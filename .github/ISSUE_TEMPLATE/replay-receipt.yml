@@ -1,0 +1,87 @@
+name: Independent Cleanroom Replay / Refutation Receipt (M1 / E3)
+description: Submit an unaffiliated third-party cleanroom replay (PASS, MISMATCH, ERROR, or refutation) for any ADMITTED_M0 kit.
+title: "[E3 Replay] <asset_id> — <PASS|MISMATCH|ERROR>"
+labels: ["e3-replay"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for running an independent verification or refutation check.
+        **Mismatches, errors, and valid refutations are equally valuable and recorded verbatim.**
+        See [`E3-VERIFICATION-POLICY.md`](https://github.com/RISCON-Labs/parallax-verify/blob/main/E3-VERIFICATION-POLICY.md) for the exact E3 eligibility rules.
+
+        **1-Minute Zero-Install Option:** Fork this repository, enable Actions on your fork, run **Cleanroom Replay (E1 Cross-OS — 6 ADMITTED_M0 Kits)** (`workflow_dispatch`), and paste your fork's public Actions run URL + output `det_sha256` below.
+
+  - type: dropdown
+    id: asset_id
+    attributes:
+      label: Kit Asset ID
+      options:
+        - "pq-verify (IRC-W, Pack-A, NIST ACVP C11+Go)"
+        - "pqc-inventory (IRC-W, Pack-A, CycloneDX 1.6 CBOM)"
+        - "repo-cpp-kernels-core21-bitpack-rev3 (IRC-W, Pack-B, C++20 BitPack)"
+        - "repo-cpp-kernels-core24-qp (IRC-B/partial-W, Pack-B, C11 KKT Verifier)"
+        - "sillok (IRC-W, Pack-F, RFC 3161 Dual-TSA)"
+        - "compound-reinsurance (IRC-W, Pack-E, Honest-Miss Disaster Scoring)"
+        - "ALL 6 ADMITTED_M0 Kits (Fork GitHub Actions Run)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Observed Outcome
+      options:
+        - "PASS (deterministic_result_sha256 matches reference)"
+        - "MISMATCH (PASS verdict but different deterministic_result_sha256)"
+        - "FAIL / ERROR (kit exited non-zero or failed live receipt verification)"
+        - "REFUTATION (methodological, cryptographic, or soundness defect)"
+    validations:
+      required: true
+
+  - type: input
+    id: public_replay_url
+    attributes:
+      label: Public Replay URL (Fork GitHub Actions Run, Gist, or Build Log)
+      description: Must be hosted under your own account or independent public infrastructure (not RISCON-Labs' own CI run).
+      placeholder: "https://github.com/<your-handle>/parallax-verify/actions/runs/..."
+    validations:
+      required: true
+
+  - type: input
+    id: verifier_affiliation
+    attributes:
+      label: Verifier Affiliation / Independence Disclosure
+      description: Organization, university, or "Independent researcher". Disclose if this is a reciprocal replay swap.
+      placeholder: "Independent researcher (unaffiliated with RISCON Labs; not paid)"
+    validations:
+      required: true
+
+  - type: input
+    id: commit_and_core_sha
+    attributes:
+      label: Tested Commit SHA & Frozen Core SHA-256
+      description: Full commit SHA of parallax-verify tested, and sha256sum of scripts/verify_pack.py.
+      placeholder: "commit=448941d9... verify_pack_sha256=5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: deterministic_digests
+    attributes:
+      label: Emitted `deterministic_result_sha256` & Environment
+      description: Paste the summary lines (`UBUNTU_M0_PASS ...` or receipt fields) plus OS, CPU architecture, and compiler/runtime versions.
+      placeholder: |
+        OS / Arch: Ubuntu 24.04 x86_64 (or macOS arm64 / Linux aarch64)
+        Toolchains: Python 3.x, gcc/clang x.y, go 1.23, openssl x.y
+        det_sha256: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Findings, Mismatches, or Defect Details (Optional)
+      description: Any discrepancy, security issue, reproducibility friction, or critique.
+    validations:
+      required: false

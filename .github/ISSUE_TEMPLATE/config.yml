@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: E3 Independence & Replay Policy
+    url: https://github.com/RISCON-Labs/parallax-verify/blob/main/E3-VERIFICATION-POLICY.md
+    about: Exact definitions of unaffiliated verifier, distinct org, IRC-W vs IRC-B, and how PASS/FAIL/MISMATCH receipts are recorded.
+  - name: External Cleanroom Replay Guide (6 ADMITTED_M0 Kits)
+    url: https://github.com/RISCON-Labs/parallax-verify/blob/main/EXTERNAL-REPLAY-GUIDE.md
+    about: Per-kit verification commands, pinned SHA-256 digests, and explicit non-claims.

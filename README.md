@@ -37,14 +37,24 @@ Verify any generated receipt against the live workspace snapshot:
 python3 -IB scripts/verify_pack.py --verify-receipt /tmp/pqc_inventory.json --against-live
 ```
 
-Full replay instructions, exact pinned digests, release notes, and explicit per-kit non-claims are in [`EXTERNAL-REPLAY-GUIDE.md`](EXTERNAL-REPLAY-GUIDE.md).
+Full replay instructions, exact pinned digests, release notes, and explicit per-kit non-claims are in [`EXTERNAL-REPLAY-GUIDE.md`](EXTERNAL-REPLAY-GUIDE.md). Independent `E3` qualification definitions (`unaffiliated`, distinct `org`, `IRC-W` vs `IRC-B`) are locked in [`E3-VERIFICATION-POLICY.md`](E3-VERIFICATION-POLICY.md).
+
+## 1-Minute Zero-Install Replay (Fork & GitHub Actions)
+
+No local toolchain setup required:
+1. **Fork** this repository under your own GitHub account.
+2. Open your fork's **Actions** tab, enable workflows, and run **Cleanroom Replay (E1 Cross-OS — 6 ADMITTED_M0 Kits)** (`workflow_dispatch`).
+3. Submit your fork's public Actions run URL and emitted `det_sha256` (or any mismatch/failure) via the **[Replay Receipt Issue Form](https://github.com/RISCON-Labs/parallax-verify/issues/new?template=replay-receipt.yml)**.
 
 ## Submitting an Independent Replay or Refutation
 
-Open an issue on this repository with:
+Use the **[Replay Receipt Issue Form](https://github.com/RISCON-Labs/parallax-verify/issues/new?template=replay-receipt.yml)** (or open an issue) with:
 1. Kit `asset_id` and `mode`
 2. Your emitted receipt JSON (or `deterministic_result_sha256` and `verdict`)
 3. OS, architecture, and compiler/runtime versions (or a link to your own public CI run / fork)
+4. Independence / affiliation disclosure (see [`E3-VERIFICATION-POLICY.md`](E3-VERIFICATION-POLICY.md))
+
+Mismatches, errors, and valid refutations are recorded verbatim alongside passing replays.
 
 ## License
 
