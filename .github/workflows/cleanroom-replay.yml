@@ -1,4 +1,4 @@
-name: Cleanroom Replay (E1 Cross-OS)
+name: Cleanroom Replay (E1 Cross-OS — 6 ADMITTED_M0 Kits)
 
 on:
   push:
@@ -21,12 +21,13 @@ jobs:
         with:
           go-version: '1.23'
 
-      - name: Verify frozen core SHA-256
+      - name: Verify frozen core SHA-256 and public SHA256SUMS.txt
         run: |
           EXPECTED="5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
           ACTUAL="$(sha256sum scripts/verify_pack.py | awk '{print $1}')"
           echo "verify_pack.py sha256=$ACTUAL"
           test "$ACTUAL" = "$EXPECTED"
+          sha256sum -c SHA256SUMS.txt
 
       - name: Replay sillok (ADMITTED_M0_ONLY)
         run: |
@@ -44,17 +45,63 @@ jobs:
           python3 -IB scripts/verify_pack.py --asset pq-verify --mode quick --out /tmp/receipt_pq.json
           python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_pq.json --against-live
 
-      - name: Summarize deterministic digests
+      - name: Replay W1 IRC-SOTA pqc-inventory (ADMITTED_M0_ONLY)
         run: |
-          python3 - <<'PY'
+          python3 -IB scripts/verify_pack.py --asset pqc-inventory --mode quick --out /tmp/receipt_pqc_inventory.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_pqc_inventory.json --against-live
+
+      - name: Replay W1 IRC-SOTA core21-bitpack-rev3 (ADMITTED_M0_ONLY)
+        run: |
+          python3 -IB scripts/verify_pack.py --asset repo-cpp-kernels-core21-bitpack-rev3 --mode quick --out /tmp/receipt_core21.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_core21.json --against-live
+
+      - name: Replay W1 IRC-SOTA core24-qp (ADMITTED_M0_ONLY)
+        run: |
+          python3 -IB scripts/verify_pack.py --asset repo-cpp-kernels-core24-qp --mode quick --out /tmp/receipt_core24.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_core24.json --against-live
+
+      - name: Core 21 v6 permanent negative regression tests (T22-C21-L1)
+        run: |
+          python3 -IB - <<'PY'
+          import importlib.util, json, pathlib, sys
+          sys.dont_write_bytecode = True
+          spec = importlib.util.spec_from_file_location("c21", "kits/wstiger-core21-sota/verify_core21.py")
+          c21 = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(c21)
+          man = json.loads(pathlib.Path("kits/wstiger-core21-sota/source/core21_rev3_sota/grade/unseen_input_manifest.json").read_text("utf-8"))
+          assert len(c21.validate_unseen_manifest_columns(man)) == 41
+          base40 = [dict(c) for c in man["columns"][:40]]
+          cases = {
+              "41_valid_plus_None": {**man, "columns": [dict(c) for c in man["columns"]] + [None]},
+              "40_valid_plus_None": {**man, "columns": base40 + [None]},
+              "41_valid_plus_int": {**man, "columns": [dict(c) for c in man["columns"]] + [123]},
+              "columns_not_list": {**man, "columns": None},
+              "root_not_dict": ["not", "a", "dict"],
+              "duplicate_col": {**man, "columns": base40 + [dict(man["columns"][0])]},
+              "missing_col_key": {**man, "columns": base40 + [{"dataset": "ClickBench"}]},
+              "empty_string_col": {**man, "columns": base40 + [{"dataset": "ClickBench", "col": ""}]},
+              "non_str_col": {**man, "columns": base40 + [{"dataset": "ClickBench", "col": 123}]},
+          }
+          for name, bad in cases.items():
+              try:
+                  c21.validate_unseen_manifest_columns(bad)
+                  raise AssertionError(f"{name} unexpectedly passed")
+              except c21.VerificationError as e:
+                  assert e.code == "UNSEEN_MANIFEST_COLUMNS_INVALID", (name, e.code)
+          print(f"CORE21_V6_REGRESSIONS_PASS count={len(cases)}")
+          PY
+
+      - name: Summarize deterministic digests (6/6 ADMITTED_M0)
+        run: |
+          python3 -IB - <<'PY'
           import json
-          for name in ("sillok", "cx2", "pq"):
+          for name in ("sillok", "cx2", "pq", "pqc_inventory", "core21", "core24"):
               r = json.load(open(f"/tmp/receipt_{name}.json"))
-              print(f"{r['asset_id']}: verdict={r['verdict']} policy={r['verification_policy']} det_sha256={r['deterministic_result_sha256']}")
+              print(f"UBUNTU_M0_PASS {r['asset_id']}: status={r['admission_status']} rel={r['release_id']} verdict={r['verdict']} policy={r['verification_policy']} det_sha256={r['deterministic_result_sha256']}")
           PY
 
       - name: Upload replay receipts
         uses: actions/upload-artifact@v4
         with:
-          name: cleanroom-ubuntu-receipts
+          name: cleanroom-ubuntu-receipts-6kits
           path: /tmp/receipt_*.json

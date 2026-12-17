@@ -15,8 +15,12 @@
       "release_id": "sillok-d5-v4",
       "kit_verification_policy": "PARALLAX-M0-v4",
       "maker_family": "google",
-      "supported_modes": ["quick"],
-      "approved_modes": ["quick"],
+      "supported_modes": [
+        "quick"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
       "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
       "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
       "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
@@ -30,7 +34,9 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5532",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
           "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
           "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
@@ -44,7 +50,9 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5533",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
           "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
           "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
@@ -57,8 +65,13 @@
       "release_id": "pq-verify-d5-v9",
       "kit_verification_policy": "PARALLAX-M0-v9",
       "maker_family": "google",
-      "supported_modes": ["quick", "full"],
-      "approved_modes": ["quick"],
+      "supported_modes": [
+        "quick",
+        "full"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
       "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
       "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
       "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
@@ -72,7 +85,9 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5534",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
           "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
           "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
@@ -86,7 +101,9 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5535",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
           "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
           "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
@@ -99,8 +116,12 @@
       "release_id": "compound-reinsurance-d5-v5",
       "kit_verification_policy": "PARALLAX-M0-v5",
       "maker_family": "google",
-      "supported_modes": ["quick"],
-      "approved_modes": ["quick"],
+      "supported_modes": [
+        "quick"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
       "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
       "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
       "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
@@ -114,7 +135,9 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5532",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
           "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
           "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
@@ -128,10 +151,162 @@
           "findings_m": 0,
           "findings_l": 0,
           "sillok_seal_id": "S-20261217-5533",
-          "audited_modes": ["quick"],
+          "audited_modes": [
+            "quick"
+          ],
           "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
           "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
           "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    },
+    "pqc-inventory": {
+      "status": "ADMITTED_M0",
+      "release_id": "pqc-inventory-sota-v5",
+      "kit_verification_policy": "PARALLAX-M0-v8",
+      "maker_family": "google",
+      "supported_modes": [
+        "quick"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
+      "release_manifest_sha256": "31eedcf830c5023d5852f143507d4ed6afae55d1eba62861558a804cad42a9ea",
+      "runner_sha256": "785878873e40f68c23140c30d67384314ecf1bfb18ab734cb6b799d02da1e3cb",
+      "runner_binding_sha256": "6b02c252385dc6f6088ede4fdc2844c97855ee3a8c1d084aeb00cacb0217765b",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5545",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "31eedcf830c5023d5852f143507d4ed6afae55d1eba62861558a804cad42a9ea",
+          "runner_sha256": "785878873e40f68c23140c30d67384314ecf1bfb18ab734cb6b799d02da1e3cb",
+          "runner_binding_sha256": "6b02c252385dc6f6088ede4fdc2844c97855ee3a8c1d084aeb00cacb0217765b",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5546",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "31eedcf830c5023d5852f143507d4ed6afae55d1eba62861558a804cad42a9ea",
+          "runner_sha256": "785878873e40f68c23140c30d67384314ecf1bfb18ab734cb6b799d02da1e3cb",
+          "runner_binding_sha256": "6b02c252385dc6f6088ede4fdc2844c97855ee3a8c1d084aeb00cacb0217765b",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    },
+    "repo-cpp-kernels-core21-bitpack-rev3": {
+      "status": "ADMITTED_M0",
+      "release_id": "core21-bitpack-rev3-sota-v6",
+      "kit_verification_policy": "PARALLAX-M0-v8",
+      "maker_family": "google",
+      "supported_modes": [
+        "quick"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
+      "release_manifest_sha256": "d80bd9aebd669395c2ba242ad5323948004eabb1ec66ba49825782f1aad30382",
+      "runner_sha256": "c1f3fec2e646cc573f4e13ee7e4a44d2fde2a082a58b2c88e66997e1737952e0",
+      "runner_binding_sha256": "2b983e3d3d2c0b1a269130bb354c55a8d5710fc27aefcf7fbac488a09cac0d3e",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5547",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "d80bd9aebd669395c2ba242ad5323948004eabb1ec66ba49825782f1aad30382",
+          "runner_sha256": "c1f3fec2e646cc573f4e13ee7e4a44d2fde2a082a58b2c88e66997e1737952e0",
+          "runner_binding_sha256": "2b983e3d3d2c0b1a269130bb354c55a8d5710fc27aefcf7fbac488a09cac0d3e",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5548",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "d80bd9aebd669395c2ba242ad5323948004eabb1ec66ba49825782f1aad30382",
+          "runner_sha256": "c1f3fec2e646cc573f4e13ee7e4a44d2fde2a082a58b2c88e66997e1737952e0",
+          "runner_binding_sha256": "2b983e3d3d2c0b1a269130bb354c55a8d5710fc27aefcf7fbac488a09cac0d3e",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    },
+    "repo-cpp-kernels-core24-qp": {
+      "status": "ADMITTED_M0",
+      "release_id": "core24-qp-v612-sota-v5",
+      "kit_verification_policy": "PARALLAX-M0-v8",
+      "maker_family": "google",
+      "supported_modes": [
+        "quick"
+      ],
+      "approved_modes": [
+        "quick"
+      ],
+      "release_manifest_sha256": "b36cdc6986014839c8af0612cb8e3c82208a1a7ece284c0977e0075cf321de0e",
+      "runner_sha256": "e5e9034b826f94c86ff2fcfbf56eb4dc1d6c5f40766160aef32876f62b061bb2",
+      "runner_binding_sha256": "110e1dd35dce38c4ecaf5db0eb1ac6981ac36c097df5bee8be235f263403d46e",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5545",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "b36cdc6986014839c8af0612cb8e3c82208a1a7ece284c0977e0075cf321de0e",
+          "runner_sha256": "e5e9034b826f94c86ff2fcfbf56eb4dc1d6c5f40766160aef32876f62b061bb2",
+          "runner_binding_sha256": "110e1dd35dce38c4ecaf5db0eb1ac6981ac36c097df5bee8be235f263403d46e",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5546",
+          "audited_modes": [
+            "quick"
+          ],
+          "release_manifest_sha256": "b36cdc6986014839c8af0612cb8e3c82208a1a7ece284c0977e0075cf321de0e",
+          "runner_sha256": "e5e9034b826f94c86ff2fcfbf56eb4dc1d6c5f40766160aef32876f62b061bb2",
+          "runner_binding_sha256": "110e1dd35dce38c4ecaf5db0eb1ac6981ac36c097df5bee8be235f263403d46e",
           "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
         }
       ]

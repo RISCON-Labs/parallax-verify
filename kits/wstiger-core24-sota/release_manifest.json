@@ -1,0 +1,24 @@
+{
+  "asset_id": "repo-cpp-kernels-core24-qp",
+  "file_count": 16,
+  "files": {
+    "expected_metrics.json": "318c9f6ebf6a48ac92c642b0daf211fd433eb96896899dc215779e9426237d98",
+    "source/core24_v612_sota/README.md": "338099ed5eb78eeb946d636bb910c76b6344b9b0d658813397f1ee43d08ef301",
+    "source/core24_v612_sota/grade/EVIDENCE.sha256": "a10ec745aeac2410d5c582f489cda9a1f458aeb7bdbe86ed33ca3c429ea92192",
+    "source/core24_v612_sota/grade/LOCK-v612.md": "ced386158223bd34370d781b286772c9c3f4f02c087ec72f8ffb01c9ae197750",
+    "source/core24_v612_sota/grade/SEED-v612.json": "daf7520c3b491f31d9de3248102deeb8e0ae6b70da8296919d7d72d7aa3d920a",
+    "source/core24_v612_sota/grade/judge_codex.py": "021667603741ac10f6eba2c4cdc474d7f947e2276ca2a0ac67af8acf96b68eaf",
+    "source/core24_v612_sota/grade/judge_crosscheck.py": "f6af8fa0ecf0d222c313e8b386c00ba2e8ccf7bc9a1044a60ac97f4ec3f4684e",
+    "source/core24_v612_sota/grade/score_a_final.json": "3b0ef2871c625b37a93de6bb14a063de72bc2054e21154e49c076ba676eeda77",
+    "source/core24_v612_sota/grade/score_b_final.json": "c04252066e0b1be8c8d272e96675d1fd1e8fec1484b6384d6323a2cdcbeb82b6",
+    "source/core24_v612_sota/grade/verify_dual_agreement.py": "2cfed1bf15ad80fccb5802e6a195f8c2fd8bcaedba5b2e07b6b36b2bf496497b",
+    "source/core24_v612_sota/verifier/cbmc/harness_qp_kkt_verify.c": "b2195621270baae00a2b93f984270a84543916ea184e9aeb4d8b9d2e300f170a",
+    "source/core24_v612_sota/verifier/src/qp_io_and_verify.py": "853912433017ceebdf966242c34ff9cdf5e80b363b012ef988851b19e5f74896",
+    "source/core24_v612_sota/verifier/src/qp_kkt_verify.c": "fb7428082d60c5f977484c5ea056372220b3a83415e3591f56d5671b508c56f4",
+    "source/core24_v612_sota/verifier/src/qp_kkt_verify.h": "2912937e0ba56aee6939f494bf12cb366b34842ab897714d88f90cbd7173cda7",
+    "source/core24_v612_sota/verify_local.sh": "68f618cf1bb071d327a83a2439b1d5a6e669900d301787f7a57288bfcad8dcf0",
+    "verify_core24.py": "e5e9034b826f94c86ff2fcfbf56eb4dc1d6c5f40766160aef32876f62b061bb2"
+  },
+  "release_id": "core24-qp-v612-sota-v5",
+  "schema_version": "riscon.parallax.release-manifest.v1"
+}

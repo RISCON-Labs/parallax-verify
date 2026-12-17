@@ -1,0 +1,55 @@
+{
+  "asset_id": "repo-cpp-kernels-core24-qp",
+  "kit_verification_policy": "PARALLAX-M0-v8",
+  "oracle_tier": "O2",
+  "receipt_assertions": {
+    "input_sha256_exact": {
+      "source/core24_v612_sota/grade/EVIDENCE.sha256": "a10ec745aeac2410d5c582f489cda9a1f458aeb7bdbe86ed33ca3c429ea92192",
+      "source/core24_v612_sota/grade/LOCK-v612.md": "ced386158223bd34370d781b286772c9c3f4f02c087ec72f8ffb01c9ae197750",
+      "source/core24_v612_sota/grade/SEED-v612.json": "daf7520c3b491f31d9de3248102deeb8e0ae6b70da8296919d7d72d7aa3d920a",
+      "source/core24_v612_sota/grade/score_a_final.json": "3b0ef2871c625b37a93de6bb14a063de72bc2054e21154e49c076ba676eeda77",
+      "source/core24_v612_sota/grade/score_b_final.json": "c04252066e0b1be8c8d272e96675d1fd1e8fec1484b6384d6323a2cdcbeb82b6",
+      "source/core24_v612_sota/grade/verify_dual_agreement.py": "2cfed1bf15ad80fccb5802e6a195f8c2fd8bcaedba5b2e07b6b36b2bf496497b",
+      "source/core24_v612_sota/verifier/src/qp_kkt_verify.c": "fb7428082d60c5f977484c5ea056372220b3a83415e3591f56d5671b508c56f4",
+      "source/core24_v612_sota/verifier/src/qp_kkt_verify.h": "2912937e0ba56aee6939f494bf12cb366b34842ab897714d88f90cbd7173cda7"
+    },
+    "negatives_required_true": [
+      "neg1_c11_kkt_nonfinite_nan_rejected",
+      "neg2_c11_kkt_primal_violation_rejected",
+      "neg3_c11_kkt_dual_sign_violation_rejected",
+      "neg4_c11_kkt_stationarity_violation_rejected",
+      "neg5_c11_kkt_duality_gap_violation_rejected",
+      "neg6_dual_agreement_1cell_perturbation_rejected",
+      "neg7_kkt_c_source_1byte_tamper_rejected_by_manifest_gate"
+    ],
+    "positives_exact": {
+      "archived_core24_demoted_by_adapter": 0,
+      "archived_core24_false_solved": 0,
+      "archived_core24_fsum_gap_exceeded": 0,
+      "archived_core24_raw_false_solved": 0,
+      "archived_core24_total_solves": 5670,
+      "archived_official_verdict": "SOTA_MET",
+      "archived_seed_S": 597145426,
+      "c11_kkt_positive_control_a_ok": true,
+      "c11_kkt_positive_control_b_ok": true,
+      "dual_agreement_script_pass": true,
+      "evidence_entries_bundled_verified": 2,
+      "evidence_entries_external_unbundled": 19,
+      "evidence_entries_total": 21,
+      "fmt6_derived_and_matched_fields": 120,
+      "fmt6_mismatches": 0,
+      "raw_solver_traces_regraded": false,
+      "recomputed_cells_graded": 30,
+      "recomputed_cells_passed": 30,
+      "scores_and_seed_cross_match": true,
+      "standalone_manifest_files_verified": 16
+    }
+  },
+  "release_id": "core24-qp-v612-sota-v5",
+  "schema_version": "riscon.parallax.expected-metrics.v1",
+  "supported_modes": [
+    "quick"
+  ],
+  "upstream_commit": "ec8f79c2f2f9dad315fde716ce665315246e7224",
+  "upstream_repo": "RISCON-Labs/wstiger-cpp-kernels-public"
+}

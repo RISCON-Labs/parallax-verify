@@ -1,0 +1,70 @@
+{
+  "asset_id": "repo-cpp-kernels-core21-bitpack-rev3",
+  "kit_verification_policy": "PARALLAX-M0-v8",
+  "oracle_tier": "O2",
+  "receipt_assertions": {
+    "input_sha256_exact": {
+      "source/core21_rev3_sota/SHA256SUMS.txt": "9911ee39e46576aa4b5958d60f776264f24e63353fb75da3bfff3a2e5bec6771",
+      "source/core21_rev3_sota/frozen_core21_rev3_sha256.txt": "7258d169b0aed24015c17981b0fcfa721f9482d1d224ab65cfee4ed4cc128410",
+      "source/core21_rev3_sota/frozen_headers/qc/bitpack.hpp": "e4e863cec69530361f34198cbfc21bda9bd352452b4bc8ffe9d41882ee0cc7ef",
+      "source/core21_rev3_sota/frozen_headers/qc/bitpack_vnext.hpp": "f2b49fa01aa90a323ec5825a6628fea0d7dee693296dcf5c61f3b8b3da0a5686",
+      "source/core21_rev3_sota/grade/grade_m2max_native.json": "6e259926bbd228eee80acc02bff5cb28d7cbcde8fd61f5aaeeeb3594d3fab08e",
+      "source/core21_rev3_sota/grade/grade_zen4_avx2.json": "a3cfd0e46ea12b77ff9731d0ee24b63f5624fef63daf044b93e8233b2d6df384",
+      "source/core21_rev3_sota/grade/grade_zen4_avx512.json": "d141a7531722f5e2112fa0cf680a52f6723037185c9ee6ab30c93dca25d82a9a",
+      "source/core21_rev3_sota/grade/unseen_input_manifest.json": "3a111223d014b3090cb5fb3ba2b2f41f2f59d15a2a530aad27a3d2947f963361"
+    },
+    "negatives_required_true": [
+      "neg1_packed_buffer_1bit_flip_causes_roundtrip_mismatch",
+      "neg2_perturbed_seed_fails_unseen_manifest_match",
+      "neg3_raw_run_perturbation_fails_regrade_gate",
+      "neg4_frozen_header_1byte_tamper_rejected_by_manifest_gate"
+    ],
+    "positives_exact": {
+      "archived_sota_verdict_flags_all_true": true,
+      "cpp20_delta_actual_bws_verified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "cpp20_for_bw_checked": 33,
+      "cpp20_unpack_bw_checked": 33,
+      "frozen_headers_verified": 2,
+      "independent_bootstrap_ci_recomputed": false,
+      "recomputed_claim_geomeans_all_gt_1": true,
+      "regrade_arches_verified": 3,
+      "regrade_comparisons_checked": 54,
+      "regrade_mismatches": 0,
+      "regrade_raw_runs_verified": 9,
+      "standalone_manifest_files_verified": 29,
+      "unseen_clickbench_partitions": 16,
+      "unseen_manifest_seed_matches_plan": 2420368647,
+      "unseen_plan_canonical_match": true,
+      "unseen_total_columns": 41,
+      "upstream_sha256sums_verified": 26
+    }
+  },
+  "release_id": "core21-bitpack-rev3-sota-v6",
+  "schema_version": "riscon.parallax.expected-metrics.v1",
+  "supported_modes": [
+    "quick"
+  ],
+  "upstream_commit": "ec8f79c2f2f9dad315fde716ce665315246e7224",
+  "upstream_repo": "RISCON-Labs/wstiger-cpp-kernels-public"
+}

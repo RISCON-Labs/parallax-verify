@@ -1,0 +1,76 @@
+{
+  "asset_id": "pqc-inventory",
+  "kit_verification_policy": "PARALLAX-M0-v8",
+  "oracle_tier": "O1",
+  "receipt_assertions": {
+    "input_sha256_exact": {
+      "source/pqc-inventory/SHA256SUMS.txt": "3f260b0690206c1bb646ffeec03328b5b022bdc745054599879bb714b7452de8",
+      "source/pqc-inventory/pqc-inventory.py": "eb9eee74e55b289b19715d3092497b4174168c6208e5811c3a276bb56e2c8dd6",
+      "source/pqc-inventory/pqc_inventory/cbom.py": "213ba632c16aa3af66798c17e7daf330bc3262b6556cf68d8e6861a4f8142168",
+      "source/pqc-inventory/pqc_inventory/lang_scanners.py": "6798f86af21814f21e4a58b646b3dbcab004421d64b51e8d71ae4c6f46d9b506",
+      "source/pqc-inventory/pqc_inventory/safety.py": "97c1c4c22f708a22c3cf6b4af6d5a264f7699e96c73e17aaaf4060faf4615052",
+      "source/pqc-inventory/pqc_inventory/scanners.py": "6a24b6402f31b88cdfb15643e668edc87004708eea899e1abe579233e8986231",
+      "source/pqc-inventory/pqc_inventory/taxonomy.py": "81f818c7a7f61d2f6ce134c4b6b13e11fe1e6acf4003706c25946737bea0500f"
+    },
+    "negatives_required_true": [
+      "neg1_forbidden_secret_fixtures_excluded_with_counterfactual",
+      "neg2_source_1byte_tamper_rejected_by_manifest_gate",
+      "neg3_injected_broken_md5_and_rsa_detected_preserving_clean"
+    ],
+    "positives_exact": {
+      "cbom_format": "CycloneDX",
+      "cbom_spec_version": "1.6",
+      "clean_pqc_algorithm_verdicts": {
+        "ML-KEM-768": "survives",
+        "SHA-256": "survives"
+      },
+      "counterfactual_secret_vault_verdicts": {
+        "SHA-1": "broken"
+      },
+      "injected_algorithm_verdicts": {
+        "MD5": "broken",
+        "ML-KEM-768": "survives",
+        "RSA-2048": "broken",
+        "SHA-256": "survives"
+      },
+      "polyglot_algorithm_verdicts": {
+        "AES-256-GCM": "survives",
+        "ECDSA": "broken",
+        "MD5": "broken",
+        "ML-DSA-65": "survives",
+        "ML-KEM-768": "survives",
+        "RSA-2048": "broken",
+        "SHA-256": "survives"
+      },
+      "polyglot_broken_count": 3,
+      "polyglot_location_basenames": [
+        "app.py",
+        "lib.rs",
+        "srv.go"
+      ],
+      "polyglot_survives_count": 4,
+      "polyglot_total_components": 7,
+      "polyglot_unknown_count": 0,
+      "standalone_manifest_files_verified": 28,
+      "unittest_errors": 0,
+      "unittest_executed_passed": 37,
+      "unittest_expected_failures": 0,
+      "unittest_failures": 0,
+      "unittest_names_sha256": "6a4aa55abdfa699f2cab39c33655ca50b6ec55a60f944a0ad46c46ce0f6cac9f",
+      "unittest_skipped": 1,
+      "unittest_skipped_reasons": {
+        "test_v06_completeness.TestV06Completeness.test_r1_competitor_normalizer_fixes": "scripts dir not present"
+      },
+      "unittest_tests_run": 38,
+      "unittest_unexpected_successes": 0,
+      "upstream_sha256sums_verified": 25
+    }
+  },
+  "release_id": "pqc-inventory-sota-v5",
+  "schema_version": "riscon.parallax.expected-metrics.v1",
+  "supported_modes": [
+    "quick"
+  ],
+  "upstream_commit": "bc8fbdeed24155782faa9803c94d9a92f1d1e40d",
+  "upstream_repo": "RISCON-Labs/pqc-inventory"
+}

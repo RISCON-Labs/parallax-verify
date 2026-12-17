@@ -1,3 +1,6 @@
 {"asset_id": "sillok", "irc_track": "IRC-D5", "domain_pack": "Pack-F-Audit-Timestamp-Verifiers", "oracle_tier": "O1", "flagship_e3": true}
+{"asset_id": "pqc-inventory", "irc_track": "IRC-SOTA", "domain_pack": "Pack-A-Crypto-Security", "oracle_tier": "O1", "flagship_e3": true}
+{"asset_id": "repo-cpp-kernels-core21-bitpack-rev3", "irc_track": "IRC-SOTA", "domain_pack": "Pack-B-Numerical-Finance-Kernels", "oracle_tier": "O2", "flagship_e3": true}
+{"asset_id": "repo-cpp-kernels-core24-qp", "irc_track": "IRC-SOTA", "domain_pack": "Pack-B-Numerical-Finance-Kernels", "oracle_tier": "O2", "flagship_e3": true}
 {"asset_id": "pq-verify", "irc_track": "IRC-D5", "domain_pack": "Pack-A-Crypto-Security", "oracle_tier": "O1", "flagship_e3": true}
 {"asset_id": "compound-reinsurance", "irc_track": "IRC-D5", "domain_pack": "Pack-E-Public-Disaster-Actuarial", "oracle_tier": "O3", "flagship_e3": true}
