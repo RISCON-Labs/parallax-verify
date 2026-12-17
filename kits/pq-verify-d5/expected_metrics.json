@@ -1,0 +1,99 @@
+{
+  "schema_version": "riscon.parallax.expected-metrics.v2",
+  "asset_id": "pq-verify",
+  "irc_track": "IRC-D5",
+  "oracle_tier": "O1",
+  "oracle_by_claim": {
+    "nist_acvp_conformance": "O1",
+    "fips203_implicit_rejection_stdlib_shake256": "O1",
+    "c11_vs_go_differential_agreement": "O2"
+  },
+  "supported_modes": ["quick", "full"],
+  "upstream_repo_url": "https://github.com/RISCON-Labs/pq-verify.git",
+  "expected_repo_commit": "bacf2dcd1528b01454dc5e0f8c36c9d2bce38a7a",
+  "expected_archive_file_count": 31,
+  "expected_archive_tree_sha256": "b8a3c274ca7f987a7647d4b66ba940b23092e5278abac66d840f887e19ea61a6",
+  "upstream_vector_source": "usnistgov/ACVP-Server@975de31eb83d87039ec88934fdc47d8c312b892d",
+  "pinned_vectors": {
+    "ML-KEM-keyGen-FIPS203.json": {
+      "sha256": "d7a62a2c3476957f56dd8d24f9004ea6776ccfe995ffe71a65bb9506dc9c7b1b",
+      "bytes": 558841,
+      "tests": 75,
+      "standard": "FIPS203",
+      "upstream_path": "gen-val/json-files/ML-KEM-keyGen-FIPS203/internalProjection.json"
+    },
+    "ML-KEM-encapDecap-FIPS203.json": {
+      "sha256": "a556952ce869bb89c3a3196a701dad89647c193a34c86eafb61a9d710d5b810f",
+      "bytes": 1465634,
+      "tests": 165,
+      "standard": "FIPS203",
+      "upstream_path": "gen-val/json-files/ML-KEM-encapDecap-FIPS203/internalProjection.json"
+    },
+    "ML-DSA-keyGen-FIPS204.json": {
+      "sha256": "e67ee6540d40e11506c3c4e3b1f79fc1cefcd49820db99fc61f87cc8ba463baf",
+      "bytes": 882437,
+      "tests": 75,
+      "standard": "FIPS204",
+      "upstream_path": "gen-val/json-files/ML-DSA-keyGen-FIPS204/internalProjection.json"
+    },
+    "ML-DSA-sigGen-FIPS204.json": {
+      "sha256": "72dcaf5f69853ca267ccd16af9cb40949786aca0fcfbf05d1ebeba132b93af22",
+      "bytes": 8971659,
+      "tests": 360,
+      "standard": "FIPS204",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigGen-FIPS204/internalProjection.json"
+    },
+    "ML-DSA-sigVer-FIPS204.json": {
+      "sha256": "47cdd6314c7f746d02421ffcba89d4dbc7bb875ac49e07a029fdfc26fba55437",
+      "bytes": 4533178,
+      "tests": 180,
+      "standard": "FIPS204",
+      "upstream_path": "gen-val/json-files/ML-DSA-sigVer-FIPS204/internalProjection.json"
+    },
+    "SLH-DSA-keyGen-FIPS205.json": {
+      "sha256": "d7c53a1b6450087047b57aae83a5a51a0ac89ecdb23ebe071e83fbb69ae9d920",
+      "bytes": 75294,
+      "tests": 120,
+      "standard": "FIPS205",
+      "upstream_path": "gen-val/json-files/SLH-DSA-keyGen-FIPS205/internalProjection.json"
+    },
+    "SLH-DSA-sigGen-FIPS205.json": {
+      "sha256": "62b42e7c27fda5de8a94aba2943ae413b59b6ea08141f3bc035b1eceae235dba",
+      "bytes": 38178342,
+      "tests": 624,
+      "standard": "FIPS205",
+      "upstream_path": "gen-val/json-files/SLH-DSA-sigGen-FIPS205/internalProjection.json"
+    },
+    "SLH-DSA-sigVer-FIPS205.json": {
+      "sha256": "a013fc2104f4ed4799d96d51141f65b965969b2cf10646626a021b6d456ce792",
+      "bytes": 30731848,
+      "tests": 504,
+      "standard": "FIPS205",
+      "upstream_path": "gen-val/json-files/SLH-DSA-sigVer-FIPS205/internalProjection.json"
+    }
+  },
+  "expected_counts": {
+    "ml_kem_vectors": 240,
+    "ml_dsa_vectors": 615,
+    "slh_dsa_vectors": 1248,
+    "quick_vectors_per_engine": 855,
+    "full_vectors_per_engine": 2103,
+    "dsa_verify_official_pass": 36,
+    "dsa_verify_official_fail": 144,
+    "expected_quick_results_sha256": "aabb8e3caef7a7017bdb7d8d9a26aeac41558c4d74440417aba81ee6675d81bc"
+  },
+  "pinned_negative_control_cases": {
+    "dsa_verify_suite": "ML-DSA-sigVer",
+    "dsa_verify_tc_id": 3,
+    "kem_decap_suite": "ML-KEM-decap",
+    "kem_decap_tc_id": 76,
+    "kem_decap_expected_implicit_reject_shake256_hex": "287d543d602470af724303f2e7cd8c052ec314cf0eda44576a2022cbd0330f7f"
+  },
+  "non_claims": [
+    "Passing public NIST ACVP vectors is NOT formal NIST CMVP/CAVP laboratory certification",
+    "This offline kit does not fetch vectors live from GitHub/NIST; upstream provenance is exact SHA-256 equality with usnistgov/ACVP-Server@975de31eb83d87039ec88934fdc47d8c312b892d (gen-val/json-files/<suite>/internalProjection.json), independently checkable out-of-band",
+    "Quick mode covers FIPS 203 (ML-KEM) + FIPS 204 (ML-DSA) only (855 vectors x 2 engines = 1,710 evaluations); full mode adds FIPS 205 (SLH-DSA) for 2,103 x 2 = 4,206 evaluations",
+    "C11 vs Go agreement demonstrates differential consistency between two freshly built binaries; separate source audit is required for formal implementation-independence certification",
+    "Fault-injection test suite in tests/ is outside this verifier's quick/full ACVP scope"
+  ]
+}

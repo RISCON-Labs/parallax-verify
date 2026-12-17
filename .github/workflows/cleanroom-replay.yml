@@ -1,0 +1,60 @@
+name: Cleanroom Replay (E1 Cross-OS)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay-admitted-m0:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout parallax-verify
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+
+      - name: Verify frozen core SHA-256
+        run: |
+          EXPECTED="5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+          ACTUAL="$(sha256sum scripts/verify_pack.py | awk '{print $1}')"
+          echo "verify_pack.py sha256=$ACTUAL"
+          test "$ACTUAL" = "$EXPECTED"
+
+      - name: Replay sillok (ADMITTED_M0_ONLY)
+        run: |
+          python3 -IB scripts/verify_pack.py --asset sillok --mode quick --out /tmp/receipt_sillok.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_sillok.json --against-live
+
+      - name: Replay compound-reinsurance (ADMITTED_M0_ONLY)
+        run: |
+          python3 -IB scripts/verify_pack.py --asset compound-reinsurance --mode quick --out /tmp/receipt_cx2.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_cx2.json --against-live
+
+      - name: Fetch pinned pq-verify source and replay (ADMITTED_M0_ONLY)
+        run: |
+          bash kits/pq-verify-d5/fetch_source.sh
+          python3 -IB scripts/verify_pack.py --asset pq-verify --mode quick --out /tmp/receipt_pq.json
+          python3 -IB scripts/verify_pack.py --verify-receipt /tmp/receipt_pq.json --against-live
+
+      - name: Summarize deterministic digests
+        run: |
+          python3 - <<'PY'
+          import json
+          for name in ("sillok", "cx2", "pq"):
+              r = json.load(open(f"/tmp/receipt_{name}.json"))
+              print(f"{r['asset_id']}: verdict={r['verdict']} policy={r['verification_policy']} det_sha256={r['deterministic_result_sha256']}")
+          PY
+
+      - name: Upload replay receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: cleanroom-ubuntu-receipts
+          path: /tmp/receipt_*.json

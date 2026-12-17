@@ -1,0 +1,68 @@
+{
+  "policy_years": 37,
+  "rows": {
+    "colsom": 4461361,
+    "sobcov": 4011941
+  },
+  "excluded_inactive": 45,
+  "offsets": {
+    "layout.pdf": [
+      2788,
+      5803,
+      -1
+    ],
+    "sob.pdf": [
+      5208,
+      6182,
+      -1
+    ]
+  },
+  "outside_tolerance": [
+    {
+      "year": "2019",
+      "state": "AR",
+      "gap": -627551.0
+    },
+    {
+      "year": "2019",
+      "state": "FL",
+      "gap": -197831.0
+    },
+    {
+      "year": "2019",
+      "state": "IL",
+      "gap": -43255.0
+    },
+    {
+      "year": "2019",
+      "state": "IN",
+      "gap": -39230.0
+    },
+    {
+      "year": "2019",
+      "state": "LA",
+      "gap": -34214.0
+    },
+    {
+      "year": "2019",
+      "state": "MI",
+      "gap": -5950.0
+    },
+    {
+      "year": "2019",
+      "state": "NC",
+      "gap": -104206.0
+    },
+    {
+      "year": "2019",
+      "state": "TX",
+      "gap": 34829.0
+    },
+    {
+      "year": "2019",
+      "state": "WA",
+      "gap": -2304137.0
+    }
+  ],
+  "max_book_gap": 2.0
+}

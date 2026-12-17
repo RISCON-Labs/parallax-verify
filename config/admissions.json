@@ -1,0 +1,140 @@
+{
+  "schema_version": "riscon.parallax.admissions.v2",
+  "policy": "PARALLAX-M0-v8",
+  "threat_model": {
+    "m0_meaning": "Founder-attested internal cleanroom readiness gate (two distinct non-maker AI judge families issuing 0H/0M/0L against pinned closure hashes including per-asset runner_binding_sha256). M0 is NOT unaffiliated external proof; only an unaffiliated third-party replay moves M1 (E3).",
+    "local_concurrent_writer": "Mitigated by single-read O_NOFOLLOW|O_NONBLOCK regular-file acquisition for manifest, registry, admissions, and bindings, copy-then-verify disposable execution and live-verification snapshots, and bounded descriptor-relative O_NOFOLLOW private 0700 repo acquisition for pq-verify.",
+    "untrusted_git_source": "Mitigated for pq-verify/source via explicit 0700 private repo copy (descriptor-relative O_NOFOLLOW|O_NONBLOCK + fstat + fchmod + fail-closed scandir + byte/entry/depth/deadline ceilings), pure-Python .git/config allowlist and indirection rejection on the private copy, and explicit GIT_DIR/GIT_WORK_TREE/GIT_CEILING_DIRECTORIES/GIT_OPTIONAL_LOCKS=0 + core.hooksPath=/dev/null binding.",
+    "policy_field_semantics": "verification_policy on PASS receipts pins each kit's immutable build generation (validated strictly against per-asset kit_verification_policy below, requiring agreement if expected_metrics also declares one); verify_pack-generated ERROR/PENDING receipts carry verify_pack's frozen core policy (PARALLAX-M0-v8).",
+    "frozen_core_extensibility": "scripts/verify_pack.py loads bindings from config/runner_bindings.json, pins per-asset canonical runner_binding_sha256 in every closure/admission/judge record, and provides fail-closed declarative:v1 assertions so adding assets #4..#159 never mutates verify_pack_sha256 or existing ADMITTED_M0 closures.",
+    "seal_id_check_scope": "Admissions check verifies Sillok ID format and uniqueness locally; cryptographic seal authenticity is verifiable independently against Sillok public hash commitments and RFC 3161 TSRs."
+  },
+  "assets": {
+    "sillok": {
+      "status": "ADMITTED_M0",
+      "release_id": "sillok-d5-v4",
+      "kit_verification_policy": "PARALLAX-M0-v4",
+      "maker_family": "google",
+      "supported_modes": ["quick"],
+      "approved_modes": ["quick"],
+      "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
+      "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
+      "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5532",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
+          "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
+          "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5533",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "1f38dfc43bc69b4f175f418836a4f1fdc0f88408ec51b400ba24e84e1b7e8624",
+          "runner_sha256": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2",
+          "runner_binding_sha256": "0fbf82ae43364bc31f3170f29e6722b315e7f123ac4e00415ca709cd9c4dd0ce",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    },
+    "pq-verify": {
+      "status": "ADMITTED_M0",
+      "release_id": "pq-verify-d5-v9",
+      "kit_verification_policy": "PARALLAX-M0-v9",
+      "maker_family": "google",
+      "supported_modes": ["quick", "full"],
+      "approved_modes": ["quick"],
+      "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
+      "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
+      "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5534",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
+          "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
+          "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5535",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "08e0ed00dd6b64e1785ac0aa7bbdf3ffdb7a7b77890ba530f10107617dead773",
+          "runner_sha256": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a",
+          "runner_binding_sha256": "87cbfbd4c0589097ce04db7acfdb783de28ec3a8e373728913b454ec987a050e",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    },
+    "compound-reinsurance": {
+      "status": "ADMITTED_M0",
+      "release_id": "compound-reinsurance-d5-v5",
+      "kit_verification_policy": "PARALLAX-M0-v5",
+      "maker_family": "google",
+      "supported_modes": ["quick"],
+      "approved_modes": ["quick"],
+      "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
+      "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
+      "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
+      "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2",
+      "non_maker_judge_receipts": [
+        {
+          "judge_family": "anthropic",
+          "model": "claude-fable-5-2",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5532",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
+          "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
+          "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        },
+        {
+          "judge_family": "openai",
+          "model": "gpt-6.3-astra",
+          "verdict": "PASS_0H_0M_0L",
+          "findings_h": 0,
+          "findings_m": 0,
+          "findings_l": 0,
+          "sillok_seal_id": "S-20261217-5533",
+          "audited_modes": ["quick"],
+          "release_manifest_sha256": "e10c0fa5e1ce9e7b49c1647cf4d6d63cde44e01f5f906249f7febb1121915c49",
+          "runner_sha256": "8e551d9a9941d65868abd7ea41cb39ea06564946aa42fa4a18b5a5a0645e08c0",
+          "runner_binding_sha256": "c0c6ec0b70c5b5c46a240948294721875cd9ec3a684484ddff88dc99fc98f69d",
+          "verify_pack_sha256": "5c772f8d4bcffe3f44cb3a930a5ea3fc54ab45e58aef4b894776fc5ce7c705d2"
+        }
+      ]
+    }
+  }
+}

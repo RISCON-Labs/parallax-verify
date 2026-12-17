@@ -1,0 +1,41 @@
+{
+  "schema_version": "riscon.parallax.expected-metrics.v2",
+  "asset_id": "sillok",
+  "irc_track": "IRC-D5",
+  "oracle_tier": "O1",
+  "oracle_by_claim": {
+    "rfc3161_dual_tsa_verification": "O1",
+    "commitment_line_sha256_chain": "O2_deterministic_canonical_sha256"
+  },
+  "supported_modes": ["quick"],
+  "execution_profile": "single",
+  "claim_type": "Cryptographic recomputation of canonical Sillok public commitment lineSha256 chain (S-20261217-5458..5460), canonical DER SHA-256 TimeStampReq imprint verification, exact CMS SignerInfo.sid certificate resolution, and independent OpenSSL RFC 3161 dual-TSA verification against Mozilla/Apple Root Store pinned DigiCert & Certum root fingerprints, plus 6 structural tamper-rejection controls",
+  "non_claims": [
+    "Does not verify private entry text bodies (hash-only public commitment layer only)",
+    "Does not assert OpenTimestamps Bitcoin block finality offline without OTS client",
+    "Offline OpenSSL verification does not perform live CRL/OCSP revocation lookup; relies on present-time trust evaluation"
+  ],
+  "expected_sequences": [5458, 5459, 5460],
+  "expected_record_ids": ["S-20261217-5458", "S-20261217-5459", "S-20261217-5460"],
+  "expected_initial_prev_line_sha256": "6053ae0e20b682afd069be11ce4917e387de6290c2cdc7735be968cacc91a058",
+  "expected_target_id": "S-20261217-5460",
+  "expected_target_line_sha256": "af6e558adbf70547fb2b6279de34216669c79aa9f1547164433c35b93e624c6b",
+  "pinned_root_ca_der_sha256": {
+    "digicert_trusted_root_g4": "552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988",
+    "certum_trusted_network_ca": "5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e"
+  },
+  "pinned_signer_cert_der_sha256": {
+    "digicert": "2da09da7f4131f9fe72db6c5e6e9c9656755af043f1ea742cc0d2120e141ebfc",
+    "certum": "85be90e10ad2438d7cc928b6af48b09ab208177cecf8b0126c58d3910525c43c"
+  },
+  "pinned_fixture_sha256": {
+    "005460-certum.tsq": "0de37d6c48e69c3c0a2005062b620870db19cf35a5a1be550fb67f123d8bc3ee",
+    "005460-certum.tsr": "2c9332d8b39b60a382a1ce7a0fe1e126c426e5d541a6cd5998bc09dacdd6e0a1",
+    "005460-digicert.tsq": "bb36de067a312d1224f2b3742e3461c43dbc8a8c25870711770615712f13a423",
+    "005460-digicert.tsr": "5e35dc6afc7b764da8ea1ff112f8e48c6d8637b63def1f1e983eed6b37d8aba2",
+    "certum_trusted_network_ca.pem": "43f1bade6454349c258017cc99113f8b6a5712e3807e82ad9371348d52d60190",
+    "commitment_chain_5458_5460.jsonl": "7a522c7a992c818349eaeb12b56cdb2987d2dbcee50797b41cec95db69d2423a",
+    "digicert_trusted_root_g4.pem": "ce7d6b44f5d510391be98c8d76b18709400a30cd87659bfebe1c6f97ff5181ee"
+  },
+  "required_negative_controls": 6
+}

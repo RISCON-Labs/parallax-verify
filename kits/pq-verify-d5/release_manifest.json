@@ -1,0 +1,11 @@
+{
+  "schema_version": "riscon.parallax.release-manifest.v1",
+  "asset_id": "pq-verify",
+  "release_id": "pq-verify-d5-v9",
+  "file_count": 3,
+  "files": {
+    "expected_metrics.json": "364dce46d3a3c6470f59e7c3990134c370c1b40a4d86047ce17a632bd39ad830",
+    "fetch_source.sh": "b26b6cfbacbc84cef84ea3b743b001957d9ea21c8b40098f01f0bccfd12df8d9",
+    "verify_pq.py": "9594bac7d0b2a0f035c21526e4adbdd2bf3463739dcc6823226ad302baeb323a"
+  }
+}

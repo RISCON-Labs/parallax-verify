@@ -1,0 +1,15 @@
+{
+  "model.py": "255eca98fe59636aca967e7a8f35a11d819f537124f264c85e4b198cfd4efe23",
+  "robust.py": "4bab5413d725cd436498ecb889f11d9ee50fa543aeb25e9f60b33c8e895555e4",
+  "prepare.py": "05b143d133e46ef33b8585caed42f82d300428bf2f090073791b6180856b58bf",
+  "evaluate.py": "88bd2ae4e14cd2234f2a8716f2213823decbc2e6f7b58bb33c5b687372a158d4",
+  "gradient.cpp": "5ef4d8a476d60eb29fa359eabd4fa6abea89ad9da23ee9bcf84312dd128465db",
+  "panel.json": "5ada1b77e5b671f6e88404f3d0d6b3c9ba849ca27fe2cb0c2c6ee45f9ae0a411",
+  "sources.json": "889bec6a3f166d4d939851212b3f3b9d57bad9c7f8a4eaf5df893eecaf16394e",
+  "core22": "7bf4606f55670f42947ec6af4f1407fdf0d22dd1bb6fc9558f3876d5b6ddbed2",
+  "vericull": "8bcb4aee719c4fd944f9d4bae3bbfedd1a9e8567d2dcf945691d2e6afcceafe2",
+  "forecast.json": "2514c755f791248bbf8c91e590fdc4b96952357370d235f4256caa4b66eb81c0",
+  "scores.json": "e2774b29bd1ffa56ef9e636defa785671e1bf6b0aa7bdfd7a96988c2f75a3319",
+  "reconciliation.json": "577838a9c709e05dcb3b8a4cf99e98905ae91fbadf537f8d26633f3a31110776",
+  "years.csv": "ccdc333c8ed100515604f21a31887d98d6eb892802f481c0ed1b14f3452da453"
+}

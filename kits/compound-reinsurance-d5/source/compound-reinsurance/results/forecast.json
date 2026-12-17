@@ -1,0 +1,1610 @@
+{
+  "year": 2027,
+  "training_years": [
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "expert_weights": {
+    "history": 0.626378199931423,
+    "recent": 0.0858328610918918,
+    "climate": 0.2877889389766852
+  },
+  "oni_jja_prior": 1.8,
+  "forecasts": {
+    "history": {
+      "mean": 92510381.74887323,
+      "p10": 46195506.64275438,
+      "p50": 88911280.5177544,
+      "p90": 147576676.8107795,
+      "es90": 162818592.0321418,
+      "compound_probability": 0.8918918918918919,
+      "p_loss_above_7_5pct": 0.6756756756756757
+    },
+    "recent": {
+      "mean": 92119727.61186653,
+      "p10": 53459150.32740018,
+      "p50": 86407400.68264253,
+      "p90": 147576676.8107795,
+      "es90": 159379038.88664803,
+      "compound_probability": 0.8496196071383028,
+      "p_loss_above_7_5pct": 0.6744357392320305
+    },
+    "climate": {
+      "mean": 85501258.98730358,
+      "p10": 43212837.069462486,
+      "p50": 80782231.91462505,
+      "p90": 144399999.23849455,
+      "es90": 157231591.67881668,
+      "compound_probability": 0.8924893540030457,
+      "p_loss_above_7_5pct": 0.6272616068461033
+    },
+    "blend": {
+      "mean": 90459702.78388709,
+      "p10": 46195506.64275438,
+      "p50": 87943621.8033129,
+      "p90": 147576676.8107795,
+      "es90": 161049597.2559659,
+      "compound_probability": 0.8884354837336479,
+      "p_loss_above_7_5pct": 0.6616362148831386
+    },
+    "independent": {
+      "mean": 92510381.74887322,
+      "p10": 47227318.95568409,
+      "p50": 81536824.61855295,
+      "p90": 160871036.4010543,
+      "es90": 184280708.04288435,
+      "compound_probability": 0.9177927927927928,
+      "p_loss_above_7_5pct": 0.5585585585585585
+    }
+  },
+  "scenarios": [
+    {
+      "policy_year": 1989,
+      "weight": 0.01877314178881922,
+      "peril_usd": {
+        "dry": 74739919.01340243,
+        "wet": 4261009.352865843,
+        "storm": 3051891.8304118924,
+        "hail": 11786311.946810663,
+        "cold": 20383547.162480872
+      },
+      "total": 114222679.3059717
+    },
+    {
+      "policy_year": 1990,
+      "weight": 0.01897002963762376,
+      "peril_usd": {
+        "dry": 30104439.403420266,
+        "wet": 8519009.018859616,
+        "storm": 894245.8243971637,
+        "hail": 15076601.88018918,
+        "cold": 4144067.358763995
+      },
+      "total": 58738363.48563022
+    },
+    {
+      "policy_year": 1991,
+      "weight": 0.019678330923049946,
+      "peril_usd": {
+        "dry": 38451514.532906525,
+        "wet": 10604241.87506427,
+        "storm": 2595412.7541020634,
+        "hail": 15575441.942658901,
+        "cold": 9806398.741089512
+      },
+      "total": 77033009.84582128
+    },
+    {
+      "policy_year": 1992,
+      "weight": 0.021391918493791583,
+      "peril_usd": {
+        "dry": 22766124.3462678,
+        "wet": 11950181.361510327,
+        "storm": 733491.8773816912,
+        "hail": 22088106.08837482,
+        "cold": 34843126.098938055
+      },
+      "total": 92381029.7724727
+    },
+    {
+      "policy_year": 1993,
+      "weight": 0.02024217491238367,
+      "peril_usd": {
+        "dry": 3084212.062426293,
+        "wet": 98949356.97348617,
+        "storm": 1673951.214578026,
+        "hail": 26216187.818158485,
+        "cold": 31163728.51518083
+      },
+      "total": 161087436.5838298
+    },
+    {
+      "policy_year": 1994,
+      "weight": 0.02028712560145374,
+      "peril_usd": {
+        "dry": 18540320.529572286,
+        "wet": 10399109.868322888,
+        "storm": 1137881.45204527,
+        "hail": 13476765.039306657,
+        "cold": 2641429.753507279
+      },
+      "total": 46195506.64275438
+    },
+    {
+      "policy_year": 1995,
+      "weight": 0.02055227497362767,
+      "peril_usd": {
+        "dry": 9295437.424124805,
+        "wet": 52240521.616957545,
+        "storm": 540051.2192716021,
+        "hail": 13830626.651330315,
+        "cold": 12036984.891628623
+      },
+      "total": 87943621.8033129
+    },
+    {
+      "policy_year": 1996,
+      "weight": 0.01995194732668432,
+      "peril_usd": {
+        "dry": 27635953.796303634,
+        "wet": 13915256.293331211,
+        "storm": 4776173.721988891,
+        "hail": 12360028.28521207,
+        "cold": 15136790.954206787
+      },
+      "total": 73824203.05104259
+    },
+    {
+      "policy_year": 1997,
+      "weight": 0.020204393469927237,
+      "peril_usd": {
+        "dry": 8100313.8294104645,
+        "wet": 16091916.65760558,
+        "storm": 1167373.1614912355,
+        "hail": 11584717.265213324,
+        "cold": 6268516.1557418825
+      },
+      "total": 43212837.069462486
+    },
+    {
+      "policy_year": 1998,
+      "weight": 0.027613663609860537,
+      "peril_usd": {
+        "dry": 14152309.256663363,
+        "wet": 17327164.318616223,
+        "storm": 1517744.3586053997,
+        "hail": 10572926.796581563,
+        "cold": 1402814.7004986745
+      },
+      "total": 44972959.43096522
+    },
+    {
+      "policy_year": 1999,
+      "weight": 0.020472165457100604,
+      "peril_usd": {
+        "dry": 26167711.47840424,
+        "wet": 44990497.471922986,
+        "storm": 1419553.0280827926,
+        "hail": 14825974.55256357,
+        "cold": 2472103.680847808
+      },
+      "total": 89875840.21182139
+    },
+    {
+      "policy_year": 2000,
+      "weight": 0.020677205239711793,
+      "peril_usd": {
+        "dry": 53356638.95341945,
+        "wet": 18214372.18044555,
+        "storm": 1220223.514563384,
+        "hail": 11268136.251246855,
+        "cold": 4851909.618079177
+      },
+      "total": 88911280.5177544
+    },
+    {
+      "policy_year": 2001,
+      "weight": 0.021011438236733442,
+      "peril_usd": {
+        "dry": 59909668.084675364,
+        "wet": 40369126.9919045,
+        "storm": 3170316.698828365,
+        "hail": 9800902.932136925,
+        "cold": 9520695.19704371
+      },
+      "total": 122770709.90458886
+    },
+    {
+      "policy_year": 2002,
+      "weight": 0.02167584190826865,
+      "peril_usd": {
+        "dry": 142143626.49614227,
+        "wet": 14628894.889080834,
+        "storm": 3410266.8176622353,
+        "hail": 10636442.572458979,
+        "cold": 8349369.461439145
+      },
+      "total": 179168600.23678347
+    },
+    {
+      "policy_year": 2003,
+      "weight": 0.024301302414274938,
+      "peril_usd": {
+        "dry": 77313168.24476178,
+        "wet": 8959689.706365436,
+        "storm": 970578.907825839,
+        "hail": 11868497.525518054,
+        "cold": 2367944.297665652
+      },
+      "total": 101479878.68213676
+    },
+    {
+      "policy_year": 2004,
+      "weight": 0.02264459980782269,
+      "peril_usd": {
+        "dry": 39650871.08809581,
+        "wet": 15545146.23198729,
+        "storm": 1193601.5635302083,
+        "hail": 10156200.379116774,
+        "cold": 26089686.535273418
+      },
+      "total": 92635505.7980035
+    },
+    {
+      "policy_year": 2005,
+      "weight": 0.024203539632437047,
+      "peril_usd": {
+        "dry": 28101679.07510731,
+        "wet": 20649010.268972423,
+        "storm": 810117.7081058824,
+        "hail": 9810353.699235026,
+        "cold": 4990077.799998827
+      },
+      "total": 64361238.55141947
+    },
+    {
+      "policy_year": 2006,
+      "weight": 0.023122629403434763,
+      "peril_usd": {
+        "dry": 109795730.16590114,
+        "wet": 6047380.862068142,
+        "storm": 1336841.1138784664,
+        "hail": 7493655.1217418,
+        "cold": 3943367.574556331
+      },
+      "total": 128616974.83814588
+    },
+    {
+      "policy_year": 2007,
+      "weight": 0.02398462836881051,
+      "peril_usd": {
+        "dry": 21735939.771900147,
+        "wet": 27923785.330672488,
+        "storm": 1887333.6384049482,
+        "hail": 9635590.62178914,
+        "cold": 25224751.319875807
+      },
+      "total": 86407400.68264253
+    },
+    {
+      "policy_year": 2008,
+      "weight": 0.023426974232009932,
+      "peril_usd": {
+        "dry": 40266562.73043376,
+        "wet": 25744166.466789298,
+        "storm": 3185834.9317100346,
+        "hail": 16340397.90945892,
+        "cold": 3810073.157304502
+      },
+      "total": 89347035.19569652
+    },
+    {
+      "policy_year": 2009,
+      "weight": 0.024008879494901703,
+      "peril_usd": {
+        "dry": 25502601.65263835,
+        "wet": 24247914.623183113,
+        "storm": 1185347.2678003132,
+        "hail": 13169426.881854633,
+        "cold": 16676941.489148637
+      },
+      "total": 80782231.91462505
+    },
+    {
+      "policy_year": 2010,
+      "weight": 0.027830729679941914,
+      "peril_usd": {
+        "dry": 4961861.173052992,
+        "wet": 43520437.97274195,
+        "storm": 914252.6947041339,
+        "hail": 11634168.689711256,
+        "cold": 2606936.0540118692
+      },
+      "total": 63637656.5842222
+    },
+    {
+      "policy_year": 2011,
+      "weight": 0.02475348339719721,
+      "peril_usd": {
+        "dry": 74084502.68299754,
+        "wet": 50846919.40914272,
+        "storm": 1993292.3470505837,
+        "hail": 13136198.004394483,
+        "cold": 4339086.794909225
+      },
+      "total": 144399999.23849455
+    },
+    {
+      "policy_year": 2012,
+      "weight": 0.02556952892780155,
+      "peril_usd": {
+        "dry": 135447937.26003984,
+        "wet": 2523785.022516687,
+        "storm": 2032748.1941142287,
+        "hail": 6109072.739322563,
+        "cold": 1463133.5947862053
+      },
+      "total": 147576676.8107795
+    },
+    {
+      "policy_year": 2013,
+      "weight": 0.028367007884694942,
+      "peril_usd": {
+        "dry": 71724778.750684,
+        "wet": 26340129.222454853,
+        "storm": 2960810.770573071,
+        "hail": 12157981.19430633,
+        "cold": 12098515.783281522
+      },
+      "total": 125282215.72129977
+    },
+    {
+      "policy_year": 2014,
+      "weight": 0.026765104094213794,
+      "peril_usd": {
+        "dry": 40540128.988598935,
+        "wet": 23454729.432106327,
+        "storm": 4460644.131146218,
+        "hail": 15322500.134918638,
+        "cold": 12367328.772729529
+      },
+      "total": 96145331.45949964
+    },
+    {
+      "policy_year": 2015,
+      "weight": 0.028748546021243552,
+      "peril_usd": {
+        "dry": 16966824.187530633,
+        "wet": 31379554.042317677,
+        "storm": 1199592.678330854,
+        "hail": 11808664.54833471,
+        "cold": 6994180.907957961
+      },
+      "total": 68348816.36447184
+    },
+    {
+      "policy_year": 2016,
+      "weight": 0.04843454889137321,
+      "peril_usd": {
+        "dry": 6617881.034902613,
+        "wet": 11222643.971654005,
+        "storm": 1288408.0688467922,
+        "hail": 11543449.121259933,
+        "cold": 1176604.0491774832
+      },
+      "total": 31848986.245840825
+    },
+    {
+      "policy_year": 2017,
+      "weight": 0.029513465595287513,
+      "peril_usd": {
+        "dry": 43251064.49045453,
+        "wet": 8520517.25677559,
+        "storm": 1128195.2292129407,
+        "hail": 8014482.685996319,
+        "cold": 2482422.1109902705
+      },
+      "total": 63396681.773429655
+    },
+    {
+      "policy_year": 2018,
+      "weight": 0.03189123432078454,
+      "peril_usd": {
+        "dry": 38228442.72223246,
+        "wet": 11729626.022266518,
+        "storm": 1071171.085047946,
+        "hail": 15704446.662224542,
+        "cold": 2217451.360534794
+      },
+      "total": 68951137.85230626
+    },
+    {
+      "policy_year": 2019,
+      "weight": 0.033413670325270074,
+      "peril_usd": {
+        "dry": 8244580.647999599,
+        "wet": 68632454.2445408,
+        "storm": 1225547.6029903116,
+        "hail": 11137586.111429995,
+        "cold": 8983108.700011456
+      },
+      "total": 98223277.30697216
+    },
+    {
+      "policy_year": 2020,
+      "weight": 0.03644382767749047,
+      "peril_usd": {
+        "dry": 30286314.766875323,
+        "wet": 28769156.206304684,
+        "storm": 5421876.987932597,
+        "hail": 7171707.71598257,
+        "cold": 9416736.884537755
+      },
+      "total": 81065792.56163293
+    },
+    {
+      "policy_year": 2021,
+      "weight": 0.033358892339828264,
+      "peril_usd": {
+        "dry": 86783738.92271882,
+        "wet": 8717671.3521593,
+        "storm": 1978505.894359437,
+        "hail": 6069149.994028659,
+        "cold": 1910160.7100646046
+      },
+      "total": 105459226.87333083
+    },
+    {
+      "policy_year": 2022,
+      "weight": 0.03445000502547067,
+      "peril_usd": {
+        "dry": 125083698.34216802,
+        "wet": 15710869.75907867,
+        "storm": 5459419.363969348,
+        "hail": 9644046.33048898,
+        "cold": 2971046.135060691
+      },
+      "total": 158869079.93076572
+    },
+    {
+      "policy_year": 2023,
+      "weight": 0.03533538265559281,
+      "peril_usd": {
+        "dry": 81325369.65745036,
+        "wet": 9941953.068967534,
+        "storm": 3531880.444605527,
+        "hail": 14618330.691465512,
+        "cold": 2734073.3773905346
+      },
+      "total": 112151607.23987947
+    },
+    {
+      "policy_year": 2024,
+      "weight": 0.057215806900837766,
+      "peril_usd": {
+        "dry": 43264046.71702853,
+        "wet": 22063976.81819659,
+        "storm": 1425911.0257556867,
+        "hail": 12129906.054008124,
+        "cold": 1216304.2781138273
+      },
+      "total": 80100144.89310277
+    },
+    {
+      "policy_year": 2025,
+      "weight": 0.04071456133024398,
+      "peril_usd": {
+        "dry": 23229341.722386442,
+        "wet": 16368262.337018555,
+        "storm": 1877259.684423059,
+        "hail": 10501794.816586737,
+        "cold": 1482491.7669853868
+      },
+      "total": 53459150.32740018
+    }
+  ],
+  "peril_mean": {
+    "dry": 45741817.96396418,
+    "wet": 23036539.60584338,
+    "storm": 2084127.0757685802,
+    "hail": 11981904.075191695,
+    "cold": 7615314.063119262
+  },
+  "states": {
+    "ND": {
+      "mean": 10983312.857534673,
+      "compound_probability": 0.7562037022584461
+    },
+    "SD": {
+      "mean": 9692109.148505578,
+      "compound_probability": 0.6431558729731036
+    },
+    "NE": {
+      "mean": 4493115.50177244,
+      "compound_probability": 0.3839992228430247
+    },
+    "KS": {
+      "mean": 10419739.684848424,
+      "compound_probability": 0.6562758068399138
+    },
+    "OK": {
+      "mean": 16578189.785000576,
+      "compound_probability": 0.8001371318118102
+    },
+    "MN": {
+      "mean": 4944324.566725788,
+      "compound_probability": 0.22796424970343082
+    },
+    "IA": {
+      "mean": 3015443.2898989697,
+      "compound_probability": 0.10606444871130252
+    },
+    "MO": {
+      "mean": 7604104.091816519,
+      "compound_probability": 0.3878182633888334
+    },
+    "CO": {
+      "mean": 10842800.22042926,
+      "compound_probability": 0.7980219490716247
+    },
+    "MT": {
+      "mean": 11886563.63735487,
+      "compound_probability": 0.8388110503532772
+    }
+  },
+  "schema": "actuarial.compound.v1",
+  "purpose": "research_only",
+  "actual_bank_or_settlement": false,
+  "portfolio": {
+    "unit": "USD",
+    "liability": {
+      "ND": 100000000,
+      "SD": 100000000,
+      "NE": 100000000,
+      "KS": 100000000,
+      "OK": 100000000,
+      "MN": 100000000,
+      "IA": 100000000,
+      "MO": 100000000,
+      "CO": 100000000,
+      "MT": 100000000
+    },
+    "premium_budget": 15000000
+  },
+  "perils": {
+    "cold": "41 42 43 44 45",
+    "dry": "11 12 22 62",
+    "hail": "21",
+    "storm": "46 47 61 63 64 92",
+    "wet": "31 51"
+  },
+  "source_manifest_sha256": "889bec6a3f166d4d939851212b3f3b9d57bad9c7f8a4eaf5df893eecaf16394e",
+  "quote_basis": "simulated",
+  "robust": {
+    "feasible_combinations": 39,
+    "cedent": {
+      "contracts": [
+        "tail_50",
+        "cat_50"
+      ],
+      "premium": 8941907.97,
+      "worst_regret": 2651223.780047387,
+      "score_change": {
+        "history": -10930906.135219172,
+        "recent": -10197182.907733396,
+        "climate": -8733946.685593516,
+        "blend": -10282606.027595729,
+        "independent": -15203482.256795794,
+        "omit_max": -8362669.403720558
+      },
+      "net_cost": {
+        "mean": 92838451.77085672,
+        "p10": 55137414.61275438,
+        "p50": 96885529.7733129,
+        "p90": 121441907.97,
+        "es90": 127253046.20132013
+      }
+    },
+    "reinsurer": {
+      "contracts": [
+        "middle_25"
+      ],
+      "premium": 10207168.5,
+      "worst_regret": 0.0,
+      "score_change": {
+        "history": -537440.8819619454,
+        "recent": -538924.8338627033,
+        "climate": -1078473.7203412727,
+        "blend": -693271.5203080401,
+        "independent": -1077175.9799249414,
+        "omit_max": -616059.5592386685
+      },
+      "underwriting_loss": {
+        "mean": -2301173.1466277563,
+        "p10": -10207168.5,
+        "p50": -721263.0491717756,
+        "p90": 2292831.5,
+        "es90": 2292831.5
+      }
+    }
+  },
+  "fixed_benchmark": {
+    "contract": "tail",
+    "eligible": true
+  },
+  "choice": {
+    "cedent": "tail",
+    "reinsurer": "middle_25",
+    "table": {
+      "none": {
+        "attachment": 0,
+        "limit": 0,
+        "share": 0,
+        "premium": 0.0,
+        "expected_recovery": 0.0,
+        "eligible": true,
+        "trigger_probability": 0.0,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 90459702.78388709,
+          "p10": 46195506.64275438,
+          "p50": 87943621.8033129,
+          "p90": 147576676.8107795,
+          "es90": 161049597.2559659
+        },
+        "cedent_score": 115166165.84911466,
+        "cedent_max_premium": 0.0,
+        "reinsurer_margin": 0.0,
+        "reinsurer_min_premium": 0.0,
+        "reinsurer_score": 0.0,
+        "unavailable_reason": null
+      },
+      "low": {
+        "attachment": 30000000.0,
+        "limit": 30000000.0,
+        "share": 1,
+        "premium": 34804182.54,
+        "expected_recovery": 27312097.661745697,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.8237756774595175,
+        "cedent_net_cost": {
+          "mean": 97951787.6621414,
+          "p10": 64804182.54,
+          "p50": 92747804.34331289,
+          "p90": 152380859.3507795,
+          "es90": 165853779.79596588
+        },
+        "cedent_score": 121717484.90897997,
+        "cedent_max_premium": 28252863.480134696,
+        "reinsurer_margin": 7492084.878254302,
+        "reinsurer_min_premium": 28252863.480134703,
+        "reinsurer_score": -6551319.059865296,
+        "unavailable_reason": "over_budget"
+      },
+      "middle": {
+        "attachment": 50000000.0,
+        "limit": 50000000.0,
+        "share": 1,
+        "premium": 40828673.98,
+        "expected_recovery": 31623981.413488977,
+        "eligible": false,
+        "trigger_probability": 0.8834602684273853,
+        "exhaustion_probability": 0.3109608288945001,
+        "cedent_net_cost": {
+          "mean": 99664395.35039811,
+          "p10": 87024180.62275438,
+          "p50": 90828673.97999999,
+          "p90": 138405350.7907795,
+          "es90": 151878271.23596585
+        },
+        "cedent_score": 117939251.9103468,
+        "cedent_max_premium": 38055587.918767825,
+        "reinsurer_margin": 9204692.56651102,
+        "reinsurer_min_premium": 38055587.91876784,
+        "reinsurer_score": -2773086.061232157,
+        "unavailable_reason": "over_budget"
+      },
+      "high": {
+        "attachment": 75000000.0,
+        "limit": 75000000.0,
+        "share": 1,
+        "premium": 27778765.9,
+        "expected_recovery": 20952491.417512026,
+        "eligible": false,
+        "trigger_probability": 0.6616362148831386,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 97285977.26637508,
+          "p10": 73974272.54275438,
+          "p50": 102778765.9,
+          "p90": 102778765.9,
+          "es90": 114401042.3626403
+        },
+        "cedent_score": 103276250.0500679,
+        "cedent_max_premium": 39668681.69904676,
+        "reinsurer_margin": 6826274.482487973,
+        "reinsurer_min_premium": 39668681.69904677,
+        "reinsurer_score": 11889915.79904677,
+        "unavailable_reason": "over_budget"
+      },
+      "wide": {
+        "attachment": 40000000.0,
+        "limit": 85000000.0,
+        "share": 1,
+        "premium": 60340072.81,
+        "expected_recovery": 46633933.13146221,
+        "eligible": false,
+        "trigger_probability": 0.9515654511086268,
+        "exhaustion_probability": 0.17818067145925146,
+        "cedent_net_cost": {
+          "mean": 104165842.46242489,
+          "p10": 100340072.81,
+          "p50": 100340072.81,
+          "p90": 122916749.62077951,
+          "es90": 136389670.06596586
+        },
+        "cedent_score": 115444182.12366423,
+        "cedent_max_premium": 60062056.535450414,
+        "reinsurer_margin": 13706139.678537793,
+        "reinsurer_min_premium": 60062056.53545043,
+        "reinsurer_score": -278016.27454957366,
+        "unavailable_reason": "over_budget"
+      },
+      "share": {
+        "attachment": 0,
+        "limit": 1000000000,
+        "share": 0.2,
+        "premium": 23527595.44,
+        "expected_recovery": 18091940.55677742,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 95895357.66710968,
+          "p10": 60484000.75420351,
+          "p50": 93882492.88265032,
+          "p90": 141588936.88862363,
+          "es90": 152367273.2447727
+        },
+        "cedent_score": 115660528.11929175,
+        "cedent_max_premium": 23033233.16982293,
+        "reinsurer_margin": 5435654.88322258,
+        "reinsurer_min_premium": 23033233.169822935,
+        "reinsurer_score": -494362.2701770663,
+        "unavailable_reason": "over_budget"
+      },
+      "tail": {
+        "attachment": 100000000.0,
+        "limit": 50000000.0,
+        "share": 1,
+        "premium": 11990539.48,
+        "expected_recovery": 8905757.63944577,
+        "eligible": true,
+        "trigger_probability": 0.3109608288945001,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 93544484.62444133,
+          "p10": 58186046.12275438,
+          "p50": 99934161.2833129,
+          "p90": 111990539.48,
+          "es90": 123612815.94264029
+        },
+        "cedent_score": 104068400.58581096,
+        "cedent_max_premium": 23088304.743303686,
+        "reinsurer_margin": 3084781.84055423,
+        "reinsurer_min_premium": 23088304.7433037,
+        "reinsurer_score": 11097765.2633037,
+        "unavailable_reason": null
+      },
+      "cat": {
+        "attachment": 125000000.0,
+        "limit": 75000000.0,
+        "share": 1,
+        "premium": 5893276.46,
+        "expected_recovery": 4220560.326614963,
+        "eligible": true,
+        "trigger_probability": 0.17818067145925146,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 92132418.91727214,
+          "p10": 52088783.102754384,
+          "p50": 93836898.26331289,
+          "p90": 130893276.46,
+          "es90": 130893276.46000001
+        },
+        "cedent_score": 105698719.0572269,
+        "cedent_max_premium": 15360723.251887769,
+        "reinsurer_margin": 1672716.133385037,
+        "reinsurer_min_premium": 15360723.251887787,
+        "reinsurer_score": 9467446.791887786,
+        "unavailable_reason": null
+      },
+      "low_25": {
+        "attachment": 30000000.0,
+        "limit": 30000000.0,
+        "share": 0.25,
+        "premium": 8701045.64,
+        "expected_recovery": 6828024.415436424,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.8237756774595175,
+        "cedent_net_cost": {
+          "mean": 92332724.00845067,
+          "p10": 50847675.62206579,
+          "p50": 89144667.4433129,
+          "p90": 148777722.4507795,
+          "es90": 162250642.89596587
+        },
+        "cedent_score": 116803995.61908099,
+        "cedent_max_premium": 7063215.870033652,
+        "reinsurer_margin": 1873021.2245635763,
+        "reinsurer_min_premium": 7063215.870033676,
+        "reinsurer_score": -1637829.7699663248,
+        "unavailable_reason": "outside_price_range"
+      },
+      "low_50": {
+        "attachment": 30000000.0,
+        "limit": 30000000.0,
+        "share": 0.5,
+        "premium": 17402091.27,
+        "expected_recovery": 13656048.830872849,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.8237756774595175,
+        "cedent_net_cost": {
+          "mean": 94205745.22301425,
+          "p10": 55499844.591377184,
+          "p50": 90345713.0733129,
+          "p90": 149978768.08077952,
+          "es90": 163451688.5259659
+        },
+        "cedent_score": 118441825.37904733,
+        "cedent_max_premium": 14126431.740067333,
+        "reinsurer_margin": 3746042.439127151,
+        "reinsurer_min_premium": 14126431.740067352,
+        "reinsurer_score": -3275659.529932648,
+        "unavailable_reason": "over_budget"
+      },
+      "low_75": {
+        "attachment": 30000000.0,
+        "limit": 30000000.0,
+        "share": 0.75,
+        "premium": 26103136.91,
+        "expected_recovery": 20484073.246309273,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.8237756774595175,
+        "cedent_net_cost": {
+          "mean": 96078766.44757782,
+          "p10": 60152013.57068859,
+          "p50": 91546758.7133129,
+          "p90": 151179813.7207795,
+          "es90": 164652734.16596586
+        },
+        "cedent_score": 120079655.14901364,
+        "cedent_max_premium": 21189647.610101014,
+        "reinsurer_margin": 5619063.663690727,
+        "reinsurer_min_premium": 21189647.610101026,
+        "reinsurer_score": -4913489.299898975,
+        "unavailable_reason": "over_budget"
+      },
+      "middle_25": {
+        "attachment": 50000000.0,
+        "limit": 50000000.0,
+        "share": 0.25,
+        "premium": 10207168.5,
+        "expected_recovery": 7905995.353372244,
+        "eligible": true,
+        "trigger_probability": 0.8834602684273853,
+        "exhaustion_probability": 0.3109608288945001,
+        "cedent_net_cost": {
+          "mean": 92760875.93051486,
+          "p10": 56402675.14275438,
+          "p50": 88664884.85248467,
+          "p90": 145283845.3107795,
+          "es90": 158756765.75596586
+        },
+        "cedent_score": 115859437.3694227,
+        "cedent_max_premium": 9513896.979691938,
+        "reinsurer_margin": 2301173.146627756,
+        "reinsurer_min_premium": 9513896.97969196,
+        "reinsurer_score": -693271.5203080401,
+        "unavailable_reason": null
+      },
+      "middle_50": {
+        "attachment": 50000000.0,
+        "limit": 50000000.0,
+        "share": 0.5,
+        "premium": 20414336.99,
+        "expected_recovery": 15811990.706744488,
+        "eligible": false,
+        "trigger_probability": 0.8834602684273853,
+        "exhaustion_probability": 0.3109608288945001,
+        "cedent_net_cost": {
+          "mean": 95062049.0671426,
+          "p10": 66609843.632754385,
+          "p50": 89386147.89165644,
+          "p90": 142991013.80077952,
+          "es90": 156463934.2459659
+        },
+        "cedent_score": 116552708.87973076,
+        "cedent_max_premium": 19027793.959383905,
+        "reinsurer_margin": 4602346.28325551,
+        "reinsurer_min_premium": 19027793.95938392,
+        "reinsurer_score": -1386543.0306160785,
+        "unavailable_reason": "over_budget"
+      },
+      "middle_75": {
+        "attachment": 50000000.0,
+        "limit": 50000000.0,
+        "share": 0.75,
+        "premium": 30621505.49,
+        "expected_recovery": 23717986.06011673,
+        "eligible": false,
+        "trigger_probability": 0.8834602684273853,
+        "exhaustion_probability": 0.3109608288945001,
+        "cedent_net_cost": {
+          "mean": 97363222.21377036,
+          "p10": 76817012.13275439,
+          "p50": 90107410.94082822,
+          "p90": 140698182.30077952,
+          "es90": 154171102.74596587
+        },
+        "cedent_score": 117245980.40003878,
+        "cedent_max_premium": 28541690.939075857,
+        "reinsurer_margin": 6903519.429883268,
+        "reinsurer_min_premium": 28541690.93907588,
+        "reinsurer_score": -2079814.5509241186,
+        "unavailable_reason": "over_budget"
+      },
+      "high_25": {
+        "attachment": 75000000.0,
+        "limit": 75000000.0,
+        "share": 0.25,
+        "premium": 6944691.47,
+        "expected_recovery": 5238122.854378006,
+        "eligible": true,
+        "trigger_probability": 0.6616362148831386,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 92166271.39950909,
+          "p10": 53140198.11275438,
+          "p50": 91652407.82248467,
+          "p90": 136377199.07808465,
+          "es90": 149387458.5276345
+        },
+        "cedent_score": 112193686.89435297,
+        "cedent_max_premium": 9917170.424761683,
+        "reinsurer_margin": 1706568.6156219933,
+        "reinsurer_min_premium": 9917170.424761692,
+        "reinsurer_score": 2972478.9547616923,
+        "unavailable_reason": null
+      },
+      "high_50": {
+        "attachment": 75000000.0,
+        "limit": 75000000.0,
+        "share": 0.5,
+        "premium": 13889382.95,
+        "expected_recovery": 10476245.708756013,
+        "eligible": true,
+        "trigger_probability": 0.6616362148831386,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 93872840.02513108,
+          "p10": 60084889.59275438,
+          "p50": 95361193.85165645,
+          "p90": 125177721.35538976,
+          "es90": 137725319.8093031
+        },
+        "cedent_score": 109221207.94959128,
+        "cedent_max_premium": 19834340.849523365,
+        "reinsurer_margin": 3413137.2412439864,
+        "reinsurer_min_premium": 19834340.849523384,
+        "reinsurer_score": 5944957.899523385,
+        "unavailable_reason": null
+      },
+      "high_75": {
+        "attachment": 75000000.0,
+        "limit": 75000000.0,
+        "share": 0.75,
+        "premium": 20834074.42,
+        "expected_recovery": 15714368.56313402,
+        "eligible": false,
+        "trigger_probability": 0.6616362148831386,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 95579408.64075308,
+          "p10": 67029581.062754385,
+          "p50": 99069979.87082823,
+          "p90": 113978243.62269488,
+          "es90": 126063181.0809717
+        },
+        "cedent_score": 106248728.9948296,
+        "cedent_max_premium": 29751511.274285078,
+        "reinsurer_margin": 5119705.856865982,
+        "reinsurer_min_premium": 29751511.274285078,
+        "reinsurer_score": 8917436.854285076,
+        "unavailable_reason": "over_budget"
+      },
+      "wide_25": {
+        "attachment": 40000000.0,
+        "limit": 85000000.0,
+        "share": 0.25,
+        "premium": 15085018.2,
+        "expected_recovery": 11658483.282865552,
+        "eligible": false,
+        "trigger_probability": 0.9515654511086268,
+        "exhaustion_probability": 0.17818067145925146,
+        "cedent_net_cost": {
+          "mean": 93886237.70102154,
+          "p10": 59731648.182065785,
+          "p50": 91042734.55248468,
+          "p90": 141411695.0107795,
+          "es90": 154884615.45596588
+        },
+        "cedent_score": 115235669.91525206,
+        "cedent_max_premium": 15015514.133862585,
+        "reinsurer_margin": 3426534.917134447,
+        "reinsurer_min_premium": 15015514.133862607,
+        "reinsurer_score": -69504.06613739207,
+        "unavailable_reason": "over_budget"
+      },
+      "wide_50": {
+        "attachment": 40000000.0,
+        "limit": 85000000.0,
+        "share": 0.5,
+        "premium": 30170036.4,
+        "expected_recovery": 23316966.565731104,
+        "eligible": false,
+        "trigger_probability": 0.9515654511086268,
+        "exhaustion_probability": 0.17818067145925146,
+        "cedent_net_cost": {
+          "mean": 97312772.618156,
+          "p10": 73267789.7213772,
+          "p50": 94141847.30165645,
+          "p90": 135246713.21077952,
+          "es90": 148719633.6559659
+        },
+        "cedent_score": 115305173.98138946,
+        "cedent_max_premium": 30031028.2677252,
+        "reinsurer_margin": 6853069.834268894,
+        "reinsurer_min_premium": 30031028.267725214,
+        "reinsurer_score": -139008.13227478415,
+        "unavailable_reason": "over_budget"
+      },
+      "wide_75": {
+        "attachment": 40000000.0,
+        "limit": 85000000.0,
+        "share": 0.75,
+        "premium": 45255054.61,
+        "expected_recovery": 34975449.848596655,
+        "eligible": false,
+        "trigger_probability": 0.9515654511086268,
+        "exhaustion_probability": 0.17818067145925146,
+        "cedent_net_cost": {
+          "mean": 100739307.54529044,
+          "p10": 86803931.2706886,
+          "p50": 97240960.06082822,
+          "p90": 129081731.42077951,
+          "es90": 142554651.86596584
+        },
+        "cedent_score": 115374678.05752683,
+        "cedent_max_premium": 45046542.401587814,
+        "reinsurer_margin": 10279604.761403345,
+        "reinsurer_min_premium": 45046542.40158783,
+        "reinsurer_score": -208512.2084121704,
+        "unavailable_reason": "over_budget"
+      },
+      "share_25": {
+        "attachment": 0,
+        "limit": 1000000000,
+        "share": 0.05,
+        "premium": 5881898.86,
+        "expected_recovery": 4522985.139194355,
+        "eligible": true,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 91818616.50469275,
+          "p10": 49767630.170616664,
+          "p50": 89428339.57314725,
+          "p90": 146079741.83024055,
+          "es90": 158879016.2531676
+        },
+        "cedent_score": 115289756.41665894,
+        "cedent_max_premium": 5758308.292455718,
+        "reinsurer_margin": 1358913.720805645,
+        "reinsurer_min_premium": 5758308.292455734,
+        "reinsurer_score": -123590.56754426658,
+        "unavailable_reason": null
+      },
+      "share_50": {
+        "attachment": 0,
+        "limit": 1000000000,
+        "share": 0.1,
+        "premium": 11763797.72,
+        "expected_recovery": 9045970.27838871,
+        "eligible": true,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 93177530.2254984,
+          "p10": 53339753.698478945,
+          "p50": 90913057.3429816,
+          "p90": 144582806.84970155,
+          "es90": 156708435.25036928
+        },
+        "cedent_score": 115413346.9842032,
+        "cedent_max_premium": 11516616.58491145,
+        "reinsurer_margin": 2717827.44161129,
+        "reinsurer_min_premium": 11516616.584911468,
+        "reinsurer_score": -247181.13508853316,
+        "unavailable_reason": null
+      },
+      "share_75": {
+        "attachment": 0,
+        "limit": 1000000000,
+        "share": 0.15,
+        "premium": 17645696.58,
+        "expected_recovery": 13568955.417583063,
+        "eligible": false,
+        "trigger_probability": 1.0,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 94536443.94630404,
+          "p10": 56911877.226341225,
+          "p50": 92397775.11281596,
+          "p90": 143085871.8691626,
+          "es90": 154537854.247571
+        },
+        "cedent_score": 115536937.55174747,
+        "cedent_max_premium": 17274924.87736717,
+        "reinsurer_margin": 4076741.162416935,
+        "reinsurer_min_premium": 17274924.8773672,
+        "reinsurer_score": -370771.70263279974,
+        "unavailable_reason": "over_budget"
+      },
+      "tail_25": {
+        "attachment": 100000000.0,
+        "limit": 50000000.0,
+        "share": 0.25,
+        "premium": 2997634.87,
+        "expected_recovery": 2226439.4098614426,
+        "eligible": true,
+        "trigger_probability": 0.3109608288945001,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 91230898.24402566,
+          "p10": 49193141.51275438,
+          "p50": 90941256.6733129,
+          "p90": 138680142.47808462,
+          "es90": 151690401.92763448
+        },
+        "cedent_score": 112391724.53328875,
+        "cedent_max_premium": 5772076.185825914,
+        "reinsurer_margin": 771195.4601385575,
+        "reinsurer_min_premium": 5772076.185825925,
+        "reinsurer_score": 2774441.315825925,
+        "unavailable_reason": null
+      },
+      "tail_50": {
+        "attachment": 100000000.0,
+        "limit": 50000000.0,
+        "share": 0.5,
+        "premium": 5995269.74,
+        "expected_recovery": 4452878.819722885,
+        "eligible": true,
+        "trigger_probability": 0.3109608288945001,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 92002093.7041642,
+          "p10": 52190776.382754385,
+          "p50": 93938891.54331289,
+          "p90": 129783608.14538975,
+          "es90": 142331206.5993031
+        },
+        "cedent_score": 109617283.21746281,
+        "cedent_max_premium": 11544152.371651843,
+        "reinsurer_margin": 1542390.920277115,
+        "reinsurer_min_premium": 11544152.37165185,
+        "reinsurer_score": 5548882.63165185,
+        "unavailable_reason": null
+      },
+      "tail_75": {
+        "attachment": 100000000.0,
+        "limit": 50000000.0,
+        "share": 0.75,
+        "premium": 8992904.61,
+        "expected_recovery": 6679318.229584329,
+        "eligible": true,
+        "trigger_probability": 0.3109608288945001,
+        "exhaustion_probability": 0.07636802184612299,
+        "cedent_net_cost": {
+          "mean": 92773289.16430277,
+          "p10": 55188411.25275438,
+          "p50": 96936526.4133129,
+          "p90": 120887073.81269488,
+          "es90": 132972011.27097166
+        },
+        "cedent_score": 106842841.90163687,
+        "cedent_max_premium": 17316228.557477772,
+        "reinsurer_margin": 2313586.3804156706,
+        "reinsurer_min_premium": 17316228.557477776,
+        "reinsurer_score": 8323323.947477777,
+        "unavailable_reason": null
+      },
+      "cat_25": {
+        "attachment": 125000000.0,
+        "limit": 75000000.0,
+        "share": 0.25,
+        "premium": 1473319.12,
+        "expected_recovery": 1055140.0816537407,
+        "eligible": true,
+        "trigger_probability": 0.17818067145925146,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 90877881.82223336,
+          "p10": 47668825.76275438,
+          "p50": 89416940.9233129,
+          "p90": 143405826.72808462,
+          "es90": 153510517.0619744
+        },
+        "cedent_score": 112799304.15614274,
+        "cedent_max_premium": 3840180.81297192,
+        "reinsurer_margin": 418179.0383462594,
+        "reinsurer_min_premium": 3840180.812971947,
+        "reinsurer_score": 2366861.6929719467,
+        "unavailable_reason": null
+      },
+      "cat_50": {
+        "attachment": 125000000.0,
+        "limit": 75000000.0,
+        "share": 0.5,
+        "premium": 2946638.23,
+        "expected_recovery": 2110280.1633074814,
+        "eligible": true,
+        "trigger_probability": 0.17818067145925146,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 91296060.85057962,
+          "p10": 49142144.87275438,
+          "p50": 90890260.0333129,
+          "p90": 139234976.63538975,
+          "es90": 145971436.85798293
+        },
+        "cedent_score": 110432442.45317078,
+        "cedent_max_premium": 7680361.625943869,
+        "reinsurer_margin": 836358.0666925185,
+        "reinsurer_min_premium": 7680361.625943894,
+        "reinsurer_score": 4733723.395943893,
+        "unavailable_reason": null
+      },
+      "cat_75": {
+        "attachment": 125000000.0,
+        "limit": 75000000.0,
+        "share": 0.75,
+        "premium": 4419957.35,
+        "expected_recovery": 3165420.244961222,
+        "eligible": true,
+        "trigger_probability": 0.17818067145925146,
+        "exhaustion_probability": 0.0,
+        "cedent_net_cost": {
+          "mean": 91714239.88892587,
+          "p10": 50615463.992754385,
+          "p50": 92363579.15331289,
+          "p90": 135064126.5526949,
+          "es90": 138432356.66399148
+        },
+        "cedent_score": 108065580.76019883,
+        "cedent_max_premium": 11520542.438915819,
+        "reinsurer_margin": 1254537.1050387775,
+        "reinsurer_min_premium": 11520542.43891584,
+        "reinsurer_score": 7100585.08891584,
+        "unavailable_reason": null
+      }
+    }
+  },
+  "sensitivity": {
+    "0": "none",
+    "0.15": "cat",
+    "0.35": "tail",
+    "0.6": "tail",
+    "1": "tail"
+  },
+  "core22": {
+    "checked_paths": 1036,
+    "derivatives": 5180,
+    "max_usd_difference": 2.9802322387695312e-08,
+    "max_derivative_difference": 0.014847636222839355,
+    "recovery_change_for_1pct_local": {
+      "low": {
+        "dry": 27679.77494696675,
+        "wet": 23861.581231811364,
+        "storm": 2443.800307314741,
+        "hail": 20721.055593285528,
+        "cold": 4149.358062368065
+      },
+      "middle": {
+        "dry": 168580.9973246378,
+        "wet": 146188.85584803837,
+        "storm": 10827.489550330321,
+        "hail": 70957.61238388754,
+        "cold": 50454.16434718827
+      },
+      "high": {
+        "dry": 311681.3652746535,
+        "wet": 142728.18194089443,
+        "storm": 13015.747361697004,
+        "hail": 69316.43958951448,
+        "cold": 54458.308401530376
+      },
+      "wide": {
+        "dry": 280980.6310850773,
+        "wet": 174215.00191913545,
+        "storm": 15096.238030638984,
+        "hail": 93298.07042791396,
+        "cold": 60649.73097124284
+      },
+      "share": {
+        "dry": 91483.63592792836,
+        "wet": 46073.07921168676,
+        "storm": 4168.254151537161,
+        "hail": 23963.808150383393,
+        "cold": 15230.62812623852
+      },
+      "tail": {
+        "dry": 201799.47330002923,
+        "wet": 39982.45025831056,
+        "storm": 5545.119221406041,
+        "hail": 24341.528795445083,
+        "cold": 13797.80094458243
+      },
+      "cat": {
+        "dry": 173232.20772914164,
+        "wet": 50714.75715794286,
+        "storm": 5120.998091020823,
+        "hail": 20929.952815615557,
+        "cold": 14933.526796493039
+      },
+      "low_25": {
+        "dry": 6919.943736741688,
+        "wet": 5965.395307952841,
+        "storm": 610.9500768286853,
+        "hail": 5180.263898321382,
+        "cold": 1037.3395155920161
+      },
+      "low_50": {
+        "dry": 13839.887473483375,
+        "wet": 11930.790615905682,
+        "storm": 1221.9001536573705,
+        "hail": 10360.527796642764,
+        "cold": 2074.6790311840323
+      },
+      "low_75": {
+        "dry": 20759.831210225064,
+        "wet": 17896.18592385852,
+        "storm": 1832.8502304860558,
+        "hail": 15540.791694964148,
+        "cold": 3112.0185467760484
+      },
+      "middle_25": {
+        "dry": 42145.24933115945,
+        "wet": 36547.21396200959,
+        "storm": 2706.8723875825804,
+        "hail": 17739.403095971884,
+        "cold": 12613.541086797068
+      },
+      "middle_50": {
+        "dry": 84290.4986623189,
+        "wet": 73094.42792401918,
+        "storm": 5413.744775165161,
+        "hail": 35478.80619194377,
+        "cold": 25227.082173594135
+      },
+      "middle_75": {
+        "dry": 126435.74799347833,
+        "wet": 109641.64188602877,
+        "storm": 8120.617162747741,
+        "hail": 53218.20928791565,
+        "cold": 37840.6232603912
+      },
+      "high_25": {
+        "dry": 77920.34131866337,
+        "wet": 35682.04548522361,
+        "storm": 3253.936840424251,
+        "hail": 17329.10989737862,
+        "cold": 13614.577100382594
+      },
+      "high_50": {
+        "dry": 155840.68263732674,
+        "wet": 71364.09097044721,
+        "storm": 6507.873680848502,
+        "hail": 34658.21979475724,
+        "cold": 27229.154200765188
+      },
+      "high_75": {
+        "dry": 233761.02395599012,
+        "wet": 107046.13645567081,
+        "storm": 9761.810521272751,
+        "hail": 51987.32969213587,
+        "cold": 40843.73130114778
+      },
+      "wide_25": {
+        "dry": 70245.15777126933,
+        "wet": 43553.75047978386,
+        "storm": 3774.059507659746,
+        "hail": 23324.51760697849,
+        "cold": 15162.43274281071
+      },
+      "wide_50": {
+        "dry": 140490.31554253865,
+        "wet": 87107.50095956773,
+        "storm": 7548.119015319492,
+        "hail": 46649.03521395698,
+        "cold": 30324.86548562142
+      },
+      "wide_75": {
+        "dry": 210735.47331380798,
+        "wet": 130661.25143935157,
+        "storm": 11322.178522979239,
+        "hail": 69973.55282093547,
+        "cold": 45487.298228432126
+      },
+      "share_25": {
+        "dry": 22870.90898198209,
+        "wet": 11518.26980292169,
+        "storm": 1042.0635378842903,
+        "hail": 5990.952037595848,
+        "cold": 3807.65703155963
+      },
+      "share_50": {
+        "dry": 45741.81796396418,
+        "wet": 23036.53960584338,
+        "storm": 2084.1270757685807,
+        "hail": 11981.904075191696,
+        "cold": 7615.31406311926
+      },
+      "share_75": {
+        "dry": 68612.72694594626,
+        "wet": 34554.80940876507,
+        "storm": 3126.1906136528705,
+        "hail": 17972.856112787544,
+        "cold": 11422.971094678895
+      },
+      "tail_25": {
+        "dry": 50449.86832500731,
+        "wet": 9995.61256457764,
+        "storm": 1386.2798053515103,
+        "hail": 6085.382198861271,
+        "cold": 3449.4502361456075
+      },
+      "tail_50": {
+        "dry": 100899.73665001462,
+        "wet": 19991.22512915528,
+        "storm": 2772.5596107030206,
+        "hail": 12170.764397722542,
+        "cold": 6898.900472291215
+      },
+      "tail_75": {
+        "dry": 151349.60497502194,
+        "wet": 29986.837693732916,
+        "storm": 4158.839416054531,
+        "hail": 18256.14659658381,
+        "cold": 10348.350708436823
+      },
+      "cat_25": {
+        "dry": 43308.05193228541,
+        "wet": 12678.689289485716,
+        "storm": 1280.2495227552058,
+        "hail": 5232.488203903889,
+        "cold": 3733.3816991232598
+      },
+      "cat_50": {
+        "dry": 86616.10386457082,
+        "wet": 25357.37857897143,
+        "storm": 2560.4990455104116,
+        "hail": 10464.976407807779,
+        "cold": 7466.7633982465195
+      },
+      "cat_75": {
+        "dry": 129924.15579685624,
+        "wet": 38036.06786845715,
+        "storm": 3840.7485682656165,
+        "hail": 15697.464611711666,
+        "cold": 11200.145097369783
+      }
+    }
+  },
+  "shock_scenarios": {
+    "dry_heat": {
+      "factors": [
+        1.5,
+        1,
+        1,
+        1,
+        1
+      ],
+      "fixed": "tail",
+      "net_cost": {
+        "mean": 108466561.49217409,
+        "p10": 67456206.38754052,
+        "p50": 111990539.48,
+        "p90": 145505379.40109643,
+        "es90": 181151394.60368368
+      },
+      "new_choice": "cat"
+    },
+    "rain_wind": {
+      "factors": [
+        1,
+        1.5,
+        1.5,
+        1,
+        1
+      ],
+      "fixed": "tail",
+      "net_cost": {
+        "mean": 102259723.49517906,
+        "p10": 66385953.24957603,
+        "p50": 110713405.87191871,
+        "p90": 131444763.97228973,
+        "es90": 144334163.00121745
+      },
+      "new_choice": "cat"
+    },
+    "all": {
+      "factors": [
+        1.3,
+        1.3,
+        1.3,
+        1.3,
+        1.3
+      ],
+      "fixed": "tail",
+      "net_cost": {
+        "mean": 110408845.88065453,
+        "p10": 72044698.1155807,
+        "p50": 111990539.48,
+        "p90": 153840219.33401337,
+        "es90": 171355015.91275567
+      },
+      "new_choice": "cat"
+    }
+  }
+}

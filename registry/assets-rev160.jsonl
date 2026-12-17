@@ -1,0 +1,3 @@
+{"asset_id": "sillok", "irc_track": "IRC-D5", "domain_pack": "Pack-F-Audit-Timestamp-Verifiers", "oracle_tier": "O1", "flagship_e3": true}
+{"asset_id": "pq-verify", "irc_track": "IRC-D5", "domain_pack": "Pack-A-Crypto-Security", "oracle_tier": "O1", "flagship_e3": true}
+{"asset_id": "compound-reinsurance", "irc_track": "IRC-D5", "domain_pack": "Pack-E-Public-Disaster-Actuarial", "oracle_tier": "O3", "flagship_e3": true}

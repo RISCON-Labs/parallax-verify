@@ -1,0 +1,73 @@
+{
+  "schema_version": "riscon.parallax.expected-metrics.v2",
+  "asset_id": "compound-reinsurance",
+  "irc_track": "IRC-D5",
+  "oracle_tier": "O3",
+  "oracle_by_claim": {
+    "cx2_derived_csv_rescoring_candidate_and_anchor_T": "O3_pinned_derived_fixtures",
+    "compound_model_13_pure_unit_tests": "O2_deterministic_unit_oracle",
+    "portal_bridge_5_tamper_rejections": "O2_deterministic_hash_gate"
+  },
+  "supported_modes": ["quick"],
+  "execution_profile": "single",
+  "requires_python": ">=3.10",
+  "claim_type": "Independent recomputation from SHA-256-pinned USDA RMA/NOAA-derived county-year CSV fixtures (17,015 CONUS rows in labels.csv; 4,056 scored test cells identical across answer_A.csv, answer_B.csv, reference.csv views A & B) under the locked 1% loss-ratio rule (cause_cents >= liability_usd <=> indemnity_usd / liability_usd >= 0.01), independently reproducing BOTH Candidate C (A=0.185444, B=0.184093) and Anchor T (A=0.184844, B=0.183075) plus the FAILED prediction exam verdict, alongside 13 bundled pure model unit tests and 5/5 portal bridge tamper rejections verified from an isolated manifest-pinned snapshot",
+  "non_claims": [
+    "Does NOT claim SOTA, outperformance vs anchor T, or underwriting profitability",
+    "Prediction exam CX-2 FAILED (worse than T by +0.3246% / +0.5560%, under-prediction bias -3.3626%p / -5.4471%p); reproduced verbatim without cherry-picking",
+    "Does NOT verify raw 79-file USDA RMA/NOAA zip ingestion from upstream servers (starts from SHA-256-pinned derived county-year CSV fixtures)",
+    "Does NOT regenerate answer_A.csv or answer_B.csv candidate predictions from bundled model code (rescores SHA-256-pinned submitted predictions)",
+    "Does NOT include internal workspace-coupled tests (test_duplicate, test_sources, or delivery_boundary) which depend on founder-local paths outside this standalone kit",
+    "Operational level remains L4 until live 09:10 monitoring registration is confirmed"
+  ],
+  "pinned_fixture_sha256": {
+    "fixtures/cx2/answer_A.csv": "6fc525368f3fb9374b8e0e38140199cc44d009b4bbb92851936fb809b31b9ed6",
+    "fixtures/cx2/answer_B.csv": "695381b6bd0715959ecaf68683b79ff01ef093670a826c2a7209c0a1079a6e26",
+    "fixtures/cx2/labels.csv": "d20e9b24277fa784b0d119ba7603c7a85caeedd9d7a2f834f08f4b56b38a3511",
+    "fixtures/cx2/reference.csv": "685ea14fbd662eb2e37d11035b6dde103270911bc3a203885d00b60d5cc8b59b"
+  },
+  "expected_pure_unittest_names": [
+    "test_aggregate",
+    "test_cashflows",
+    "test_combined_paths",
+    "test_compound",
+    "test_forecast_input",
+    "test_hold",
+    "test_marginals",
+    "test_no_future",
+    "test_no_gain_out_of_thin_air",
+    "test_recompute_seller",
+    "test_risk",
+    "test_scenarios",
+    "test_units"
+  ],
+  "expected_bridge_year": 2027,
+  "expected_bridge_mutations_rejected": 5,
+  "expected_cx2": {
+    "conus_label_rows": 17015,
+    "total_test_cells": 4056,
+    "defined_cells": 4014,
+    "excluded_missing_liability": 41,
+    "excluded_nonpositive_liability": 1,
+    "excluded_total": 42,
+    "events": 1340,
+    "view_A": {
+      "candidate_brier_6dp": "0.185444",
+      "anchor_T_brier_6dp": "0.184844",
+      "bias_pp_4dp": "-3.3626",
+      "rel_degradation_pct_4dp": "0.3246"
+    },
+    "view_B": {
+      "candidate_brier_6dp": "0.184093",
+      "anchor_T_brier_6dp": "0.183075",
+      "bias_pp_4dp": "-5.4471",
+      "rel_degradation_pct_4dp": "0.5560"
+    }
+  },
+  "pinned_negative_control_cells": {
+    "label_tamper_key": ["01021", 2020],
+    "liability_corrupt_key": ["01021", 2020],
+    "high_slope_pred_key": ["01095", 2020]
+  },
+  "required_negative_controls": 3
+}

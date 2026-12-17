@@ -1,0 +1,17 @@
+{
+  "schema_version": "riscon.parallax.release-manifest.v1",
+  "asset_id": "sillok",
+  "release_id": "sillok-d5-v4",
+  "file_count": 9,
+  "files": {
+    "expected_metrics.json": "e0669d32d0a54aa3c4e4d425cdc9e3841db3425fde6f039643a8ba41d61dae86",
+    "fixtures/005460-certum.tsq": "0de37d6c48e69c3c0a2005062b620870db19cf35a5a1be550fb67f123d8bc3ee",
+    "fixtures/005460-certum.tsr": "2c9332d8b39b60a382a1ce7a0fe1e126c426e5d541a6cd5998bc09dacdd6e0a1",
+    "fixtures/005460-digicert.tsq": "bb36de067a312d1224f2b3742e3461c43dbc8a8c25870711770615712f13a423",
+    "fixtures/005460-digicert.tsr": "5e35dc6afc7b764da8ea1ff112f8e48c6d8637b63def1f1e983eed6b37d8aba2",
+    "fixtures/certum_trusted_network_ca.pem": "43f1bade6454349c258017cc99113f8b6a5712e3807e82ad9371348d52d60190",
+    "fixtures/commitment_chain_5458_5460.jsonl": "7a522c7a992c818349eaeb12b56cdb2987d2dbcee50797b41cec95db69d2423a",
+    "fixtures/digicert_trusted_root_g4.pem": "ce7d6b44f5d510391be98c8d76b18709400a30cd87659bfebe1c6f97ff5181ee",
+    "verify_sillok.py": "7acddeba11cd7dd268163f9f469fc1e418589ebed98e69a432c83ca099283cc2"
+  }
+}

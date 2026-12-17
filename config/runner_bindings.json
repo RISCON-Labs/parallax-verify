@@ -1,0 +1,33 @@
+{
+  "schema_version": "riscon.parallax.runner-bindings.v1",
+  "note": "Externalized runner bindings decoupled from scripts/verify_pack.py so adding assets #4..#159 never mutates verify_pack_sha256 or invalidates existing ADMITTED_M0 closures.",
+  "bindings": {
+    "sillok": {
+      "kit_dir": "kits/sillok-d5",
+      "script": "kits/sillok-d5/verify_sillok.py",
+      "expected": "kits/sillok-d5/expected_metrics.json",
+      "manifest": "kits/sillok-d5/release_manifest.json",
+      "predicate_profile": "builtin:sillok",
+      "excluded_top_dirs": [],
+      "extra_source_arg": null
+    },
+    "pq-verify": {
+      "kit_dir": "kits/pq-verify-d5",
+      "script": "kits/pq-verify-d5/verify_pq.py",
+      "expected": "kits/pq-verify-d5/expected_metrics.json",
+      "manifest": "kits/pq-verify-d5/release_manifest.json",
+      "predicate_profile": "builtin:pq-verify",
+      "excluded_top_dirs": ["source"],
+      "extra_source_arg": "source/pq-verify"
+    },
+    "compound-reinsurance": {
+      "kit_dir": "kits/compound-reinsurance-d5",
+      "script": "kits/compound-reinsurance-d5/verify_cx2.py",
+      "expected": "kits/compound-reinsurance-d5/expected_metrics.json",
+      "manifest": "kits/compound-reinsurance-d5/release_manifest.json",
+      "predicate_profile": "builtin:compound-reinsurance",
+      "excluded_top_dirs": [],
+      "extra_source_arg": null
+    }
+  }
+}
